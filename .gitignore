@@ -38,6 +38,8 @@ scale/runs/auxiliary/
 scale/runs/weights/*
 !scale/runs/weights/d0096-*-101.tdl
 scale/data/pg98*
+scale/data/pg2701*
+scale/replica/*/
 scale/memory/
 scale/arithmetic/
 scale/preview/
