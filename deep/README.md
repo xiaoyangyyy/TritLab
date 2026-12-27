@@ -1,6 +1,6 @@
 # TritLab Deep　普通深度网络的三值权重实验
 
-> **GitHub 版本**　当前目录包含源码、离线网页、汇总结果和逐次得分表。可以直接运行 `python check_files.py` 和 `python tests.py`。下文中需要全部 618 个模型、逐样本记录和桥接文件的复核步骤，请在 [完整实验包](https://github.com/xiaoyangyyy/TritLab/releases/download/tritlab-0.5/TritLab-Deep.zip) 解压后的独立目录里执行。
+> **GitHub 版本**　当前目录包含源码、离线网页、汇总结果、逐次得分表，以及测试用的 20 组组合推理样本。安装依赖后可以直接运行 `python tests.py`。需要全部 618 个模型和逐样本记录的复核步骤（包括 `python metrics.py`），请在[完整实验包](https://github.com/xiaoyangyyy/TritLab/releases/download/tritlab-0.5/TritLab-Deep.zip)解压后的独立目录里执行。
 
 直接打开 **TritLab-Deep.html**。它是 v0.5 的独立对照实验，保留现有模拟器文件不变。无需安装、登录或连接服务器。报告见同目录的 **TritLab-Deep-Report.md**。
 

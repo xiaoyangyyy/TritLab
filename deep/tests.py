@@ -17,6 +17,7 @@ from reasoning import KINDS
 from vision_text import cosine, plans
 
 torch.set_num_threads(1)
+BRIDGE = Path(__file__).resolve().parent / "bridge"
 
 
 class Weights(unittest.TestCase):
@@ -198,7 +199,7 @@ class Tasks(unittest.TestCase):
                         torch.testing.assert_close(prm.grad, p[key].grad[j], atol=1e-6, rtol=1e-5)
 
     def test_unseen(self):
-        for f in sorted(Path("bridge").glob("*.npz")):
+        for f in sorted(BRIDGE.glob("*.npz")):
             with np.load(f, allow_pickle=False) as p:
                 seen = set(map(tuple, p["train_cases"]))
                 unseen = set(map(tuple, p["cases"][p["held"]]))
@@ -214,9 +215,9 @@ class Tasks(unittest.TestCase):
                 self.assertTrue((p["train_id"] < 1200).all())
 
     def test_full_scene_grounding(self):
-        self.assertEqual(len(list(Path("bridge").glob("*.npz"))), 20)
+        self.assertEqual(len(list(BRIDGE.glob("*.npz"))), 20)
         for s in [101, 112, 120]:
-            with np.load(Path("bridge") / f"{s}.npz") as p:
+            with np.load(BRIDGE / f"{s}.npz") as p:
                 for k in ["fp32", "t3"]:
                     np.testing.assert_array_equal(p[k + "_rules"], p[k + "_bits"])
                 for k in ["train", "full", "test"]:

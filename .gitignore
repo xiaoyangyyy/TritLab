@@ -49,5 +49,4 @@ deep/data/*.gz
 deep/data/*.tgz
 deep/data/*.txt
 deep/data/*.npz
-deep/bridge/
 deep/results/*/
