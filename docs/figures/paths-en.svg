@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="494" viewBox="0 0 1120 494" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Three independent paths from input to output</title><desc id="desc">The VM adds two numbers. Feedback changes a symbolic decision. Neural benchmarks vary weight formats.</desc>
+<style>text{font-family:"Segoe UI",Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}.mono{font-family:Consolas,"SFMono-Regular","Liberation Mono",monospace}</style>
+<rect x="0.00" y="0.00" width="1120.00" height="494.00" rx="0" fill="#fbfdff"/>
+<rect x="36.00" y="33.00" width="8.00" height="31.00" rx="3" fill="#007765"/>
+<text x="60.00" y="59.00" fill="#102332" font-size="30" font-weight="700" text-anchor="start">Three independent paths from input to output</text>
+<text x="1080.00" y="56.00" fill="#485f70" font-size="18" font-weight="600" text-anchor="end" class="mono">TRITLAB   /   01</text>
+<text x="39.00" y="111.00" fill="#485f70" font-size="18" font-weight="600" text-anchor="start">INPUT</text>
+<text x="426.00" y="111.00" fill="#485f70" font-size="18" font-weight="600" text-anchor="start">COMPUTATION</text>
+<text x="814.00" y="111.00" fill="#485f70" font-size="18" font-weight="600" text-anchor="start">OUTPUT</text>
+<path d="M36.00 130.00L1084.00 130.00" stroke="#d6e0e6" stroke-width="1" fill="none" stroke-linecap="round"/>
+<rect x="36.00" y="156.00" width="68.00" height="68.00" rx="15" fill="#eaf0fd"/>
+<rect x="50.00" y="172.00" width="40.00" height="36.00" rx="6" fill="#345da8"/>
+<path d="M56.00 172.00L56.00 167.00" stroke="#345da8" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M50.00 178.00L46.00 178.00" stroke="#345da8" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M56.00 208.00L56.00 213.00" stroke="#345da8" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M90.00 178.00L94.00 178.00" stroke="#345da8" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M70.00 172.00L70.00 167.00" stroke="#345da8" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M50.00 190.00L46.00 190.00" stroke="#345da8" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M70.00 208.00L70.00 213.00" stroke="#345da8" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M90.00 190.00L94.00 190.00" stroke="#345da8" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M84.00 172.00L84.00 167.00" stroke="#345da8" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M50.00 202.00L46.00 202.00" stroke="#345da8" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M84.00 208.00L84.00 213.00" stroke="#345da8" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M90.00 202.00L94.00 202.00" stroke="#345da8" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="70.00" y="196.00" fill="white" font-size="24" font-weight="700" text-anchor="middle">±</text>
+<text x="125.00" y="185.00" fill="#102332" font-size="22" font-weight="650" text-anchor="start">Ternary VM</text>
+<text x="125.00" y="219.00" fill="#485f70" font-size="19" font-weight="400" text-anchor="start">add.tasm</text>
+<text x="426.00" y="185.00" fill="#102332" font-size="22" font-weight="650" text-anchor="start">Load two 9-trit words</text>
+<text x="426.00" y="219.00" fill="#485f70" font-size="19" font-weight="400" text-anchor="start">LD   →   ADD   →   ST</text>
+<text x="814.00" y="185.00" fill="#102332" font-size="22" font-weight="650" text-anchor="start">R2 contains 13</text>
+<text x="814.00" y="219.00" fill="#485f70" font-size="19" font-weight="400" text-anchor="start">000000+++  =  9 + 3 + 1</text>
+<path d="M336.00 190.00L384.00 190.00" stroke="#345da8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M375.00 182.00L384.00 190.00" stroke="#345da8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M375.00 198.00L384.00 190.00" stroke="#345da8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M728.00 190.00L776.00 190.00" stroke="#345da8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M767.00 182.00L776.00 190.00" stroke="#345da8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M767.00 198.00L776.00 190.00" stroke="#345da8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M36.00 249.00L1084.00 249.00" stroke="#d6e0e6" stroke-width="1" fill="none" stroke-linecap="round"/>
+<rect x="36.00" y="274.00" width="68.00" height="68.00" rx="15" fill="#ddf5ee"/>
+<rect x="60.00" y="284.00" width="6.00" height="6.00" rx="1.2" fill="#007765"/>
+<rect x="67.00" y="284.00" width="6.00" height="6.00" rx="1.2" fill="#007765"/>
+<rect x="74.00" y="284.00" width="6.00" height="6.00" rx="1.2" fill="#007765"/>
+<rect x="53.00" y="291.00" width="6.00" height="6.00" rx="1.2" fill="#007765"/>
+<rect x="60.00" y="291.00" width="6.00" height="6.00" rx="1.2" fill="#007765"/>
+<rect x="74.00" y="291.00" width="6.00" height="6.00" rx="1.2" fill="#007765"/>
+<rect x="81.00" y="291.00" width="6.00" height="6.00" rx="1.2" fill="#007765"/>
+<rect x="53.00" y="298.00" width="6.00" height="6.00" rx="1.2" fill="#007765"/>
+<rect x="81.00" y="298.00" width="6.00" height="6.00" rx="1.2" fill="#007765"/>
+<rect x="60.00" y="305.00" width="6.00" height="6.00" rx="1.2" fill="#007765"/>
+<rect x="67.00" y="305.00" width="6.00" height="6.00" rx="1.2" fill="#007765"/>
+<rect x="74.00" y="305.00" width="6.00" height="6.00" rx="1.2" fill="#007765"/>
+<rect x="53.00" y="312.00" width="6.00" height="6.00" rx="1.2" fill="#007765"/>
+<rect x="81.00" y="312.00" width="6.00" height="6.00" rx="1.2" fill="#007765"/>
+<rect x="53.00" y="319.00" width="6.00" height="6.00" rx="1.2" fill="#007765"/>
+<rect x="60.00" y="319.00" width="6.00" height="6.00" rx="1.2" fill="#007765"/>
+<rect x="74.00" y="319.00" width="6.00" height="6.00" rx="1.2" fill="#007765"/>
+<rect x="81.00" y="319.00" width="6.00" height="6.00" rx="1.2" fill="#007765"/>
+<rect x="60.00" y="326.00" width="6.00" height="6.00" rx="1.2" fill="#007765"/>
+<rect x="67.00" y="326.00" width="6.00" height="6.00" rx="1.2" fill="#007765"/>
+<rect x="74.00" y="326.00" width="6.00" height="6.00" rx="1.2" fill="#007765"/>
+<text x="125.00" y="303.00" fill="#102332" font-size="22" font-weight="650" text-anchor="start">Handwritten 8</text>
+<text x="125.00" y="337.00" fill="#485f70" font-size="19" font-weight="400" text-anchor="start">8 × 8 pixels</text>
+<text x="426.00" y="303.00" fill="#102332" font-size="22" font-weight="650" text-anchor="start">Update a symbol rule</text>
+<text x="426.00" y="337.00" fill="#485f70" font-size="19" font-weight="400" text-anchor="start">S024 gets one B vote</text>
+<text x="814.00" y="303.00" fill="#102332" font-size="22" font-weight="650" text-anchor="start">Act → defer</text>
+<text x="814.00" y="337.00" fill="#485f70" font-size="19" font-weight="400" text-anchor="start">P(A)   75%  →  60%</text>
+<path d="M336.00 308.00L384.00 308.00" stroke="#007765" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M375.00 300.00L384.00 308.00" stroke="#007765" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M375.00 316.00L384.00 308.00" stroke="#007765" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M728.00 308.00L776.00 308.00" stroke="#007765" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M767.00 300.00L776.00 308.00" stroke="#007765" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M767.00 316.00L776.00 308.00" stroke="#007765" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M36.00 367.00L1084.00 367.00" stroke="#d6e0e6" stroke-width="1" fill="none" stroke-linecap="round"/>
+<rect x="36.00" y="392.00" width="68.00" height="68.00" rx="15" fill="#fff0df"/>
+<rect x="49.00" y="430.00" width="8.00" height="16.00" rx="2" fill="#bb5100"/>
+<rect x="61.00" y="414.00" width="8.00" height="32.00" rx="2" fill="#bb5100"/>
+<rect x="73.00" y="423.00" width="8.00" height="23.00" rx="2" fill="#bb5100"/>
+<rect x="85.00" y="404.00" width="8.00" height="42.00" rx="2" fill="#bb5100"/>
+<text x="125.00" y="421.00" fill="#102332" font-size="22" font-weight="650" text-anchor="start">Next character</text>
+<text x="125.00" y="455.00" fill="#485f70" font-size="19" font-weight="400" text-anchor="start">The king …</text>
+<text x="426.00" y="421.00" fill="#102332" font-size="22" font-weight="650" text-anchor="start">Train five weight formats</text>
+<text x="426.00" y="455.00" fill="#485f70" font-size="19" font-weight="400" text-anchor="start">FP32 · FP16 · INT8 · INT4 · T3</text>
+<text x="814.00" y="421.00" fill="#102332" font-size="22" font-weight="650" text-anchor="start">Compare cost and quality</text>
+<text x="814.00" y="455.00" fill="#485f70" font-size="19" font-weight="400" text-anchor="start">Speed · VRAM · file · PPL</text>
+<path d="M336.00 426.00L384.00 426.00" stroke="#bb5100" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M375.00 418.00L384.00 426.00" stroke="#bb5100" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M375.00 434.00L384.00 426.00" stroke="#bb5100" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M728.00 426.00L776.00 426.00" stroke="#bb5100" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M767.00 418.00L776.00 426.00" stroke="#bb5100" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M767.00 434.00L776.00 426.00" stroke="#bb5100" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="470" viewBox="0 0 1120 470" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">85,154,304 个参数，文件和显存各占多少？</title><desc id="desc">部署文件、训练工作区与逐字解码工作区。每列都从零开始，按各自的最大值缩放。</desc>
+<style>text{font-family:"Segoe UI",Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}.mono{font-family:Consolas,"SFMono-Regular","Liberation Mono",monospace}</style>
+<rect x="0.00" y="0.00" width="1120.00" height="470.00" rx="0" fill="#fbfdff"/>
+<rect x="36.00" y="33.00" width="8.00" height="31.00" rx="3" fill="#007765"/>
+<text x="60.00" y="59.00" fill="#102332" font-size="30" font-weight="700" text-anchor="start">85,154,304 个参数，文件和显存各占多少？</text>
+<text x="1080.00" y="56.00" fill="#485f70" font-size="18" font-weight="600" text-anchor="end" class="mono">TRITLAB   /   02</text>
+<text x="39.00" y="113.00" fill="#485f70" font-size="19" font-weight="600" text-anchor="start">格式</text>
+<path d="M36.00 130.00L1084.00 130.00" stroke="#d6e0e6" stroke-width="1" fill="none" stroke-linecap="round"/>
+<rect x="22.00" y="353.00" width="1076.00" height="54.00" rx="8" fill="#e1f5ef"/>
+<circle cx="42.00" cy="164.00" r="5.8" fill="#4b6073"/>
+<text x="58.00" y="171.00" fill="#102332" font-size="22" font-weight="700" text-anchor="start">FP32</text>
+<circle cx="42.00" cy="218.00" r="5.8" fill="#3662b0"/>
+<text x="58.00" y="225.00" fill="#102332" font-size="22" font-weight="700" text-anchor="start">FP16</text>
+<circle cx="42.00" cy="272.00" r="5.8" fill="#bf5808"/>
+<text x="58.00" y="279.00" fill="#102332" font-size="22" font-weight="700" text-anchor="start">INT8</text>
+<circle cx="42.00" cy="326.00" r="5.8" fill="#8154ad"/>
+<text x="58.00" y="333.00" fill="#102332" font-size="22" font-weight="700" text-anchor="start">INT4</text>
+<circle cx="42.00" cy="380.00" r="5.8" fill="#007765"/>
+<text x="58.00" y="387.00" fill="#007765" font-size="22" font-weight="700" text-anchor="start">T3</text>
+<text x="151.00" y="113.00" fill="#102332" font-size="21" font-weight="650" text-anchor="start">部署文件</text>
+<text x="432.00" y="113.00" fill="#485f70" font-size="18" font-weight="500" text-anchor="end">MiB</text>
+<rect x="151.00" y="155.00" width="165.00" height="18.00" rx="3" fill="#e3ebf1"/>
+<rect x="151.00" y="155.00" width="165.00" height="18.00" rx="3" fill="#4b6073"/>
+<text x="432.00" y="171.00" fill="#102332" font-size="21" font-weight="500" text-anchor="end">324.84</text>
+<rect x="151.00" y="209.00" width="165.00" height="18.00" rx="3" fill="#e3ebf1"/>
+<rect x="151.00" y="209.00" width="82.50" height="18.00" rx="3" fill="#3662b0"/>
+<text x="432.00" y="225.00" fill="#102332" font-size="21" font-weight="500" text-anchor="end">162.42</text>
+<rect x="151.00" y="263.00" width="165.00" height="18.00" rx="3" fill="#e3ebf1"/>
+<rect x="151.00" y="263.00" width="41.65" height="18.00" rx="3" fill="#bf5808"/>
+<text x="432.00" y="279.00" fill="#102332" font-size="21" font-weight="500" text-anchor="end">82.00</text>
+<rect x="151.00" y="317.00" width="165.00" height="18.00" rx="3" fill="#e3ebf1"/>
+<rect x="151.00" y="317.00" width="21.08" height="18.00" rx="3" fill="#8154ad"/>
+<text x="432.00" y="333.00" fill="#102332" font-size="21" font-weight="500" text-anchor="end">41.50</text>
+<rect x="151.00" y="371.00" width="165.00" height="18.00" rx="3" fill="#e3ebf1"/>
+<rect x="151.00" y="371.00" width="8.73" height="18.00" rx="3" fill="#007765"/>
+<text x="432.00" y="387.00" fill="#007765" font-size="21" font-weight="700" text-anchor="end">17.20</text>
+<text x="472.00" y="113.00" fill="#102332" font-size="21" font-weight="650" text-anchor="start">训练工作区</text>
+<text x="753.00" y="113.00" fill="#485f70" font-size="18" font-weight="500" text-anchor="end">MiB</text>
+<rect x="472.00" y="155.00" width="165.00" height="18.00" rx="3" fill="#e3ebf1"/>
+<rect x="472.00" y="155.00" width="147.53" height="18.00" rx="3" fill="#4b6073"/>
+<text x="753.00" y="171.00" fill="#102332" font-size="21" font-weight="500" text-anchor="end">1,579.90</text>
+<rect x="472.00" y="209.00" width="165.00" height="18.00" rx="3" fill="#e3ebf1"/>
+<rect x="472.00" y="209.00" width="165.00" height="18.00" rx="3" fill="#3662b0"/>
+<text x="753.00" y="225.00" fill="#102332" font-size="21" font-weight="500" text-anchor="end">1,766.92</text>
+<rect x="472.00" y="263.00" width="165.00" height="18.00" rx="3" fill="#e3ebf1"/>
+<rect x="472.00" y="263.00" width="164.92" height="18.00" rx="3" fill="#bf5808"/>
+<text x="753.00" y="279.00" fill="#102332" font-size="21" font-weight="500" text-anchor="end">1,766.09</text>
+<rect x="472.00" y="317.00" width="165.00" height="18.00" rx="3" fill="#e3ebf1"/>
+<rect x="472.00" y="317.00" width="164.92" height="18.00" rx="3" fill="#8154ad"/>
+<text x="753.00" y="333.00" fill="#102332" font-size="21" font-weight="500" text-anchor="end">1,766.09</text>
+<rect x="472.00" y="371.00" width="165.00" height="18.00" rx="3" fill="#e3ebf1"/>
+<rect x="472.00" y="371.00" width="164.92" height="18.00" rx="3" fill="#007765"/>
+<text x="753.00" y="387.00" fill="#007765" font-size="21" font-weight="700" text-anchor="end">1,766.09</text>
+<text x="793.00" y="113.00" fill="#102332" font-size="21" font-weight="650" text-anchor="start">解码工作区</text>
+<text x="1074.00" y="113.00" fill="#485f70" font-size="18" font-weight="500" text-anchor="end">MiB</text>
+<rect x="793.00" y="155.00" width="165.00" height="18.00" rx="3" fill="#e3ebf1"/>
+<rect x="793.00" y="155.00" width="165.00" height="18.00" rx="3" fill="#4b6073"/>
+<text x="1074.00" y="171.00" fill="#102332" font-size="21" font-weight="500" text-anchor="end">327.16</text>
+<rect x="793.00" y="209.00" width="165.00" height="18.00" rx="3" fill="#e3ebf1"/>
+<rect x="793.00" y="209.00" width="83.11" height="18.00" rx="3" fill="#3662b0"/>
+<text x="1074.00" y="225.00" fill="#102332" font-size="21" font-weight="500" text-anchor="end">164.79</text>
+<rect x="793.00" y="263.00" width="165.00" height="18.00" rx="3" fill="#e3ebf1"/>
+<rect x="793.00" y="263.00" width="42.53" height="18.00" rx="3" fill="#bf5808"/>
+<text x="1074.00" y="279.00" fill="#102332" font-size="21" font-weight="500" text-anchor="end">84.32</text>
+<rect x="793.00" y="317.00" width="165.00" height="18.00" rx="3" fill="#e3ebf1"/>
+<rect x="793.00" y="317.00" width="22.10" height="18.00" rx="3" fill="#8154ad"/>
+<text x="1074.00" y="333.00" fill="#102332" font-size="21" font-weight="500" text-anchor="end">43.82</text>
+<rect x="793.00" y="371.00" width="165.00" height="18.00" rx="3" fill="#e3ebf1"/>
+<rect x="793.00" y="371.00" width="9.85" height="18.00" rx="3" fill="#007765"/>
+<text x="1074.00" y="387.00" fill="#007765" font-size="21" font-weight="700" text-anchor="end">19.52</text>
+<path d="M36.00 420.00L1084.00 420.00" stroke="#d6e0e6" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="38.00" y="450.00" fill="#485f70" font-size="18" font-weight="400" text-anchor="start">每列单独从零起算。工作区包含权重与本阶段所需的缓冲，不含驱动和上下文。</text>
+</svg>
