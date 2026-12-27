@@ -1,0 +1,53 @@
+{
+  "format": "TLKB4",
+  "inputs": [
+    "credential",
+    "seal",
+    "override"
+  ],
+  "rules": [
+    {
+      "id": "R1",
+      "head": "regular",
+      "expr": {
+        "all": [
+          "credential",
+          "seal"
+        ]
+      }
+    },
+    {
+      "id": "R2",
+      "head": "release",
+      "expr": {
+        "any": [
+          "regular",
+          "override"
+        ]
+      }
+    }
+  ],
+  "goal": "release",
+  "observations": [
+    {
+      "name": "credential",
+      "source": "reader",
+      "value": 1
+    },
+    {
+      "name": "seal",
+      "source": "camera",
+      "value": 1
+    },
+    {
+      "name": "seal",
+      "source": "audit",
+      "value": -1
+    },
+    {
+      "name": "override",
+      "source": "desk",
+      "value": -1
+    }
+  ]
+}

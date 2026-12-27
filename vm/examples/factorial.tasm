@@ -1,0 +1,17 @@
+; 递归算 7!，数据栈和返回栈相互独立
+.overflow trap
+LI R0, 7
+CALL fact
+OUT R1
+HALT
+fact:
+  JZ R0, base
+  PUSH R0
+  ADDI R0, R0, -1
+  CALL fact
+  POP R0
+  MUL R1, R1, R0
+  RET
+base:
+  LI R1, 1
+  RET

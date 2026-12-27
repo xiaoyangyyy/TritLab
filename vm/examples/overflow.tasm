@@ -1,0 +1,11 @@
+; 9 trit 上界 + 1，试试切换溢出策略
+LI R0, 9841
+LI R1, 1
+ADD R2, R0, R1
+BOV mark
+JMP done
+mark:
+  LI R8, 1
+done:
+  OUT R2
+  HALT

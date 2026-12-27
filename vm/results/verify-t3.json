@@ -1,0 +1,24 @@
+{
+  "model": "t3",
+  "samples": 1797,
+  "correct": 1718,
+  "engines": [
+    "fast",
+    "int16",
+    "exact"
+  ],
+  "compared_layer_values_per_engine": 190482,
+  "mismatches": 0,
+  "instructions_per_sample": 427,
+  "words": 6740,
+  "rom_bytes": 25812,
+  "seconds": {
+    "fast": 6.076492399952258,
+    "int16": 28.496449099722668,
+    "exact": 54.32912799980841
+  },
+  "packed_ram_bytes": {
+    "int16": 13480,
+    "exact": 12132
+  }
+}

@@ -1,0 +1,1442 @@
+[
+  {
+    "seed": 101,
+    "kind": "fp32",
+    "epoch": 9,
+    "validation": {
+      "epoch": 9,
+      "acc": 0.9826435246995995,
+      "loss": 0.04982693865895271
+    },
+    "exported_accuracy": 0.9826435246995995,
+    "bytes": 152746
+  },
+  {
+    "seed": 101,
+    "kind": "int8",
+    "epoch": 9,
+    "validation": {
+      "epoch": 9,
+      "acc": 0.9786381842456608,
+      "loss": 0.05271859094500542
+    },
+    "exported_accuracy": 0.9786381842456608,
+    "bytes": 38506
+  },
+  {
+    "seed": 101,
+    "kind": "b1",
+    "epoch": 30,
+    "validation": {
+      "epoch": 30,
+      "acc": 0.9746328437917223,
+      "loss": 0.05766729265451431
+    },
+    "exported_accuracy": 0.9746328437917223,
+    "bytes": 5186
+  },
+  {
+    "seed": 101,
+    "kind": "tw",
+    "epoch": 27,
+    "validation": {
+      "epoch": 27,
+      "acc": 0.9719626168224299,
+      "loss": 0.06202234700322151
+    },
+    "exported_accuracy": 0.9719626168224299,
+    "bytes": 8043
+  },
+  {
+    "seed": 101,
+    "kind": "t3",
+    "epoch": 58,
+    "validation": {
+      "epoch": 58,
+      "acc": 0.9759679572763685,
+      "loss": 0.06157495453953743
+    },
+    "exported_accuracy": 0.9759679572763685,
+    "bytes": 7843
+  },
+  {
+    "seed": 101,
+    "kind": "t3a3",
+    "epoch": 38,
+    "validation": {
+      "epoch": 38,
+      "acc": 0.9559412550066756,
+      "loss": 0.12519557774066925
+    },
+    "exported_accuracy": 0.9559412550066756,
+    "bytes": 7843
+  },
+  {
+    "seed": 102,
+    "kind": "fp32",
+    "epoch": 16,
+    "validation": {
+      "epoch": 16,
+      "acc": 0.9799732977303071,
+      "loss": 0.04912912845611572
+    },
+    "exported_accuracy": 0.9799732977303071,
+    "bytes": 152746
+  },
+  {
+    "seed": 102,
+    "kind": "int8",
+    "epoch": 15,
+    "validation": {
+      "epoch": 15,
+      "acc": 0.9813084112149533,
+      "loss": 0.050919074565172195
+    },
+    "exported_accuracy": 0.9813084112149533,
+    "bytes": 38506
+  },
+  {
+    "seed": 102,
+    "kind": "b1",
+    "epoch": 35,
+    "validation": {
+      "epoch": 35,
+      "acc": 0.9746328437917223,
+      "loss": 0.06992769241333008
+    },
+    "exported_accuracy": 0.9746328437917223,
+    "bytes": 5186
+  },
+  {
+    "seed": 102,
+    "kind": "tw",
+    "epoch": 25,
+    "validation": {
+      "epoch": 25,
+      "acc": 0.9746328437917223,
+      "loss": 0.0676579624414444
+    },
+    "exported_accuracy": 0.9746328437917223,
+    "bytes": 8043
+  },
+  {
+    "seed": 102,
+    "kind": "t3",
+    "epoch": 19,
+    "validation": {
+      "epoch": 19,
+      "acc": 0.9786381842456608,
+      "loss": 0.06786447018384933
+    },
+    "exported_accuracy": 0.9786381842456608,
+    "bytes": 7843
+  },
+  {
+    "seed": 102,
+    "kind": "t3a3",
+    "epoch": 44,
+    "validation": {
+      "epoch": 44,
+      "acc": 0.9706275033377837,
+      "loss": 0.12404429912567139
+    },
+    "exported_accuracy": 0.9706275033377837,
+    "bytes": 7843
+  },
+  {
+    "seed": 103,
+    "kind": "fp32",
+    "epoch": 10,
+    "validation": {
+      "epoch": 10,
+      "acc": 0.9879839786381842,
+      "loss": 0.04536990076303482
+    },
+    "exported_accuracy": 0.9879839786381842,
+    "bytes": 152746
+  },
+  {
+    "seed": 103,
+    "kind": "int8",
+    "epoch": 10,
+    "validation": {
+      "epoch": 10,
+      "acc": 0.9893190921228304,
+      "loss": 0.04041482135653496
+    },
+    "exported_accuracy": 0.9893190921228304,
+    "bytes": 38506
+  },
+  {
+    "seed": 103,
+    "kind": "b1",
+    "epoch": 15,
+    "validation": {
+      "epoch": 15,
+      "acc": 0.9826435246995995,
+      "loss": 0.050905510783195496
+    },
+    "exported_accuracy": 0.9826435246995995,
+    "bytes": 5186
+  },
+  {
+    "seed": 103,
+    "kind": "tw",
+    "epoch": 27,
+    "validation": {
+      "epoch": 27,
+      "acc": 0.9813084112149533,
+      "loss": 0.0395074300467968
+    },
+    "exported_accuracy": 0.9813084112149533,
+    "bytes": 8043
+  },
+  {
+    "seed": 103,
+    "kind": "t3",
+    "epoch": 33,
+    "validation": {
+      "epoch": 33,
+      "acc": 0.9813084112149533,
+      "loss": 0.04224943742156029
+    },
+    "exported_accuracy": 0.9813084112149533,
+    "bytes": 7843
+  },
+  {
+    "seed": 103,
+    "kind": "t3a3",
+    "epoch": 47,
+    "validation": {
+      "epoch": 47,
+      "acc": 0.965287049399199,
+      "loss": 0.10053469240665436
+    },
+    "exported_accuracy": 0.965287049399199,
+    "bytes": 7843
+  },
+  {
+    "seed": 104,
+    "kind": "fp32",
+    "epoch": 11,
+    "validation": {
+      "epoch": 11,
+      "acc": 0.9786381842456608,
+      "loss": 0.042244307696819305
+    },
+    "exported_accuracy": 0.9786381842456608,
+    "bytes": 152746
+  },
+  {
+    "seed": 104,
+    "kind": "int8",
+    "epoch": 8,
+    "validation": {
+      "epoch": 8,
+      "acc": 0.9799732977303071,
+      "loss": 0.044051554054021835
+    },
+    "exported_accuracy": 0.9799732977303071,
+    "bytes": 38506
+  },
+  {
+    "seed": 104,
+    "kind": "b1",
+    "epoch": 44,
+    "validation": {
+      "epoch": 44,
+      "acc": 0.9746328437917223,
+      "loss": 0.06186788156628609
+    },
+    "exported_accuracy": 0.9746328437917223,
+    "bytes": 5186
+  },
+  {
+    "seed": 104,
+    "kind": "tw",
+    "epoch": 21,
+    "validation": {
+      "epoch": 21,
+      "acc": 0.9759679572763685,
+      "loss": 0.05786136910319328
+    },
+    "exported_accuracy": 0.9759679572763685,
+    "bytes": 8043
+  },
+  {
+    "seed": 104,
+    "kind": "t3",
+    "epoch": 27,
+    "validation": {
+      "epoch": 27,
+      "acc": 0.9773030707610146,
+      "loss": 0.05700524151325226
+    },
+    "exported_accuracy": 0.9773030707610146,
+    "bytes": 7843
+  },
+  {
+    "seed": 104,
+    "kind": "t3a3",
+    "epoch": 44,
+    "validation": {
+      "epoch": 44,
+      "acc": 0.9706275033377837,
+      "loss": 0.08142568916082382
+    },
+    "exported_accuracy": 0.9706275033377837,
+    "bytes": 7843
+  },
+  {
+    "seed": 105,
+    "kind": "fp32",
+    "epoch": 52,
+    "validation": {
+      "epoch": 52,
+      "acc": 0.9933244325767691,
+      "loss": 0.02410954423248768
+    },
+    "exported_accuracy": 0.9933244325767691,
+    "bytes": 152746
+  },
+  {
+    "seed": 105,
+    "kind": "int8",
+    "epoch": 32,
+    "validation": {
+      "epoch": 32,
+      "acc": 0.9839786381842457,
+      "loss": 0.029024776071310043
+    },
+    "exported_accuracy": 0.9839786381842457,
+    "bytes": 38506
+  },
+  {
+    "seed": 105,
+    "kind": "b1",
+    "epoch": 31,
+    "validation": {
+      "epoch": 31,
+      "acc": 0.9799732977303071,
+      "loss": 0.052538204938173294
+    },
+    "exported_accuracy": 0.9799732977303071,
+    "bytes": 5186
+  },
+  {
+    "seed": 105,
+    "kind": "tw",
+    "epoch": 13,
+    "validation": {
+      "epoch": 13,
+      "acc": 0.9813084112149533,
+      "loss": 0.04112370312213898
+    },
+    "exported_accuracy": 0.9813084112149533,
+    "bytes": 8043
+  },
+  {
+    "seed": 105,
+    "kind": "t3",
+    "epoch": 34,
+    "validation": {
+      "epoch": 34,
+      "acc": 0.9799732977303071,
+      "loss": 0.04154094308614731
+    },
+    "exported_accuracy": 0.9799732977303071,
+    "bytes": 7843
+  },
+  {
+    "seed": 105,
+    "kind": "t3a3",
+    "epoch": 26,
+    "validation": {
+      "epoch": 26,
+      "acc": 0.9692923898531375,
+      "loss": 0.11305730044841766
+    },
+    "exported_accuracy": 0.9692923898531375,
+    "bytes": 7843
+  },
+  {
+    "seed": 106,
+    "kind": "fp32",
+    "epoch": 15,
+    "validation": {
+      "epoch": 15,
+      "acc": 0.9879839786381842,
+      "loss": 0.03940078988671303
+    },
+    "exported_accuracy": 0.9879839786381842,
+    "bytes": 152746
+  },
+  {
+    "seed": 106,
+    "kind": "int8",
+    "epoch": 15,
+    "validation": {
+      "epoch": 15,
+      "acc": 0.986648865153538,
+      "loss": 0.036714501678943634
+    },
+    "exported_accuracy": 0.986648865153538,
+    "bytes": 38506
+  },
+  {
+    "seed": 106,
+    "kind": "b1",
+    "epoch": 24,
+    "validation": {
+      "epoch": 24,
+      "acc": 0.9813084112149533,
+      "loss": 0.048787981271743774
+    },
+    "exported_accuracy": 0.9813084112149533,
+    "bytes": 5186
+  },
+  {
+    "seed": 106,
+    "kind": "tw",
+    "epoch": 33,
+    "validation": {
+      "epoch": 33,
+      "acc": 0.9839786381842457,
+      "loss": 0.03754866495728493
+    },
+    "exported_accuracy": 0.9839786381842457,
+    "bytes": 8043
+  },
+  {
+    "seed": 106,
+    "kind": "t3",
+    "epoch": 33,
+    "validation": {
+      "epoch": 33,
+      "acc": 0.9853137516688919,
+      "loss": 0.03803922235965729
+    },
+    "exported_accuracy": 0.9853137516688919,
+    "bytes": 7843
+  },
+  {
+    "seed": 106,
+    "kind": "t3a3",
+    "epoch": 57,
+    "validation": {
+      "epoch": 57,
+      "acc": 0.9813084112149533,
+      "loss": 0.06925104558467865
+    },
+    "exported_accuracy": 0.9813084112149533,
+    "bytes": 7843
+  },
+  {
+    "seed": 107,
+    "kind": "fp32",
+    "epoch": 28,
+    "validation": {
+      "epoch": 28,
+      "acc": 0.9933244325767691,
+      "loss": 0.022193582728505135
+    },
+    "exported_accuracy": 0.9933244325767691,
+    "bytes": 152746
+  },
+  {
+    "seed": 107,
+    "kind": "int8",
+    "epoch": 21,
+    "validation": {
+      "epoch": 21,
+      "acc": 0.9906542056074766,
+      "loss": 0.023645831272006035
+    },
+    "exported_accuracy": 0.9906542056074766,
+    "bytes": 38506
+  },
+  {
+    "seed": 107,
+    "kind": "b1",
+    "epoch": 57,
+    "validation": {
+      "epoch": 57,
+      "acc": 0.9813084112149533,
+      "loss": 0.04576165974140167
+    },
+    "exported_accuracy": 0.9813084112149533,
+    "bytes": 5186
+  },
+  {
+    "seed": 107,
+    "kind": "tw",
+    "epoch": 18,
+    "validation": {
+      "epoch": 18,
+      "acc": 0.9839786381842457,
+      "loss": 0.03794259950518608
+    },
+    "exported_accuracy": 0.9839786381842457,
+    "bytes": 8043
+  },
+  {
+    "seed": 107,
+    "kind": "t3",
+    "epoch": 26,
+    "validation": {
+      "epoch": 26,
+      "acc": 0.9879839786381842,
+      "loss": 0.03628053143620491
+    },
+    "exported_accuracy": 0.9879839786381842,
+    "bytes": 7843
+  },
+  {
+    "seed": 107,
+    "kind": "t3a3",
+    "epoch": 42,
+    "validation": {
+      "epoch": 42,
+      "acc": 0.9692923898531375,
+      "loss": 0.09746984392404556
+    },
+    "exported_accuracy": 0.9692923898531375,
+    "bytes": 7843
+  },
+  {
+    "seed": 108,
+    "kind": "fp32",
+    "epoch": 15,
+    "validation": {
+      "epoch": 15,
+      "acc": 0.9919893190921228,
+      "loss": 0.02236662432551384
+    },
+    "exported_accuracy": 0.9919893190921228,
+    "bytes": 152746
+  },
+  {
+    "seed": 108,
+    "kind": "int8",
+    "epoch": 17,
+    "validation": {
+      "epoch": 17,
+      "acc": 0.9879839786381842,
+      "loss": 0.02475626952946186
+    },
+    "exported_accuracy": 0.9879839786381842,
+    "bytes": 38506
+  },
+  {
+    "seed": 108,
+    "kind": "b1",
+    "epoch": 47,
+    "validation": {
+      "epoch": 47,
+      "acc": 0.9826435246995995,
+      "loss": 0.04362456128001213
+    },
+    "exported_accuracy": 0.9826435246995995,
+    "bytes": 5186
+  },
+  {
+    "seed": 108,
+    "kind": "tw",
+    "epoch": 23,
+    "validation": {
+      "epoch": 23,
+      "acc": 0.986648865153538,
+      "loss": 0.03884689509868622
+    },
+    "exported_accuracy": 0.986648865153538,
+    "bytes": 8043
+  },
+  {
+    "seed": 108,
+    "kind": "t3",
+    "epoch": 26,
+    "validation": {
+      "epoch": 26,
+      "acc": 0.9826435246995995,
+      "loss": 0.03799585998058319
+    },
+    "exported_accuracy": 0.9826435246995995,
+    "bytes": 7843
+  },
+  {
+    "seed": 108,
+    "kind": "t3a3",
+    "epoch": 7,
+    "validation": {
+      "epoch": 7,
+      "acc": 0.9465954606141522,
+      "loss": 0.12886950373649597
+    },
+    "exported_accuracy": 0.9465954606141522,
+    "bytes": 7843
+  },
+  {
+    "seed": 109,
+    "kind": "fp32",
+    "epoch": 60,
+    "validation": {
+      "epoch": 60,
+      "acc": 0.9813084112149533,
+      "loss": 0.051894694566726685
+    },
+    "exported_accuracy": 0.9813084112149533,
+    "bytes": 152746
+  },
+  {
+    "seed": 109,
+    "kind": "int8",
+    "epoch": 58,
+    "validation": {
+      "epoch": 58,
+      "acc": 0.9799732977303071,
+      "loss": 0.054990388453006744
+    },
+    "exported_accuracy": 0.9799732977303071,
+    "bytes": 38506
+  },
+  {
+    "seed": 109,
+    "kind": "b1",
+    "epoch": 29,
+    "validation": {
+      "epoch": 29,
+      "acc": 0.9746328437917223,
+      "loss": 0.059792410582304
+    },
+    "exported_accuracy": 0.9746328437917223,
+    "bytes": 5186
+  },
+  {
+    "seed": 109,
+    "kind": "tw",
+    "epoch": 29,
+    "validation": {
+      "epoch": 29,
+      "acc": 0.9799732977303071,
+      "loss": 0.060022737830877304
+    },
+    "exported_accuracy": 0.9799732977303071,
+    "bytes": 8043
+  },
+  {
+    "seed": 109,
+    "kind": "t3",
+    "epoch": 29,
+    "validation": {
+      "epoch": 29,
+      "acc": 0.9799732977303071,
+      "loss": 0.05959608405828476
+    },
+    "exported_accuracy": 0.9799732977303071,
+    "bytes": 7843
+  },
+  {
+    "seed": 109,
+    "kind": "t3a3",
+    "epoch": 60,
+    "validation": {
+      "epoch": 60,
+      "acc": 0.965287049399199,
+      "loss": 0.11821582913398743
+    },
+    "exported_accuracy": 0.965287049399199,
+    "bytes": 7843
+  },
+  {
+    "seed": 110,
+    "kind": "fp32",
+    "epoch": 20,
+    "validation": {
+      "epoch": 20,
+      "acc": 0.9853137516688919,
+      "loss": 0.05102074146270752
+    },
+    "exported_accuracy": 0.9853137516688919,
+    "bytes": 152746
+  },
+  {
+    "seed": 110,
+    "kind": "int8",
+    "epoch": 20,
+    "validation": {
+      "epoch": 20,
+      "acc": 0.9826435246995995,
+      "loss": 0.050777945667505264
+    },
+    "exported_accuracy": 0.9826435246995995,
+    "bytes": 38506
+  },
+  {
+    "seed": 110,
+    "kind": "b1",
+    "epoch": 49,
+    "validation": {
+      "epoch": 49,
+      "acc": 0.9773030707610146,
+      "loss": 0.05070441588759422
+    },
+    "exported_accuracy": 0.9773030707610146,
+    "bytes": 5186
+  },
+  {
+    "seed": 110,
+    "kind": "tw",
+    "epoch": 37,
+    "validation": {
+      "epoch": 37,
+      "acc": 0.9839786381842457,
+      "loss": 0.0397680401802063
+    },
+    "exported_accuracy": 0.9839786381842457,
+    "bytes": 8043
+  },
+  {
+    "seed": 110,
+    "kind": "t3",
+    "epoch": 44,
+    "validation": {
+      "epoch": 44,
+      "acc": 0.9839786381842457,
+      "loss": 0.037035491317510605
+    },
+    "exported_accuracy": 0.9839786381842457,
+    "bytes": 7843
+  },
+  {
+    "seed": 110,
+    "kind": "t3a3",
+    "epoch": 34,
+    "validation": {
+      "epoch": 34,
+      "acc": 0.9666221628838452,
+      "loss": 0.11305961012840271
+    },
+    "exported_accuracy": 0.9666221628838452,
+    "bytes": 7843
+  },
+  {
+    "seed": 111,
+    "kind": "fp32",
+    "epoch": 24,
+    "validation": {
+      "epoch": 24,
+      "acc": 0.9893190921228304,
+      "loss": 0.023748772218823433
+    },
+    "exported_accuracy": 0.9893190921228304,
+    "bytes": 152746
+  },
+  {
+    "seed": 111,
+    "kind": "int8",
+    "epoch": 21,
+    "validation": {
+      "epoch": 21,
+      "acc": 0.9893190921228304,
+      "loss": 0.0281188003718853
+    },
+    "exported_accuracy": 0.9893190921228304,
+    "bytes": 38506
+  },
+  {
+    "seed": 111,
+    "kind": "b1",
+    "epoch": 30,
+    "validation": {
+      "epoch": 30,
+      "acc": 0.9786381842456608,
+      "loss": 0.04540567845106125
+    },
+    "exported_accuracy": 0.9786381842456608,
+    "bytes": 5186
+  },
+  {
+    "seed": 111,
+    "kind": "tw",
+    "epoch": 37,
+    "validation": {
+      "epoch": 37,
+      "acc": 0.9839786381842457,
+      "loss": 0.037485212087631226
+    },
+    "exported_accuracy": 0.9839786381842457,
+    "bytes": 8043
+  },
+  {
+    "seed": 111,
+    "kind": "t3",
+    "epoch": 48,
+    "validation": {
+      "epoch": 48,
+      "acc": 0.9839786381842457,
+      "loss": 0.03637510538101196
+    },
+    "exported_accuracy": 0.9839786381842457,
+    "bytes": 7843
+  },
+  {
+    "seed": 111,
+    "kind": "t3a3",
+    "epoch": 34,
+    "validation": {
+      "epoch": 34,
+      "acc": 0.9732977303070761,
+      "loss": 0.07932589948177338
+    },
+    "exported_accuracy": 0.9732977303070761,
+    "bytes": 7843
+  },
+  {
+    "seed": 112,
+    "kind": "fp32",
+    "epoch": 58,
+    "validation": {
+      "epoch": 58,
+      "acc": 0.9946595460614153,
+      "loss": 0.017504412680864334
+    },
+    "exported_accuracy": 0.9946595460614153,
+    "bytes": 152746
+  },
+  {
+    "seed": 112,
+    "kind": "int8",
+    "epoch": 45,
+    "validation": {
+      "epoch": 45,
+      "acc": 0.9933244325767691,
+      "loss": 0.02156539261341095
+    },
+    "exported_accuracy": 0.9933244325767691,
+    "bytes": 38506
+  },
+  {
+    "seed": 112,
+    "kind": "b1",
+    "epoch": 41,
+    "validation": {
+      "epoch": 41,
+      "acc": 0.9786381842456608,
+      "loss": 0.04668748378753662
+    },
+    "exported_accuracy": 0.9786381842456608,
+    "bytes": 5186
+  },
+  {
+    "seed": 112,
+    "kind": "tw",
+    "epoch": 54,
+    "validation": {
+      "epoch": 54,
+      "acc": 0.9826435246995995,
+      "loss": 0.03537576645612717
+    },
+    "exported_accuracy": 0.9826435246995995,
+    "bytes": 8043
+  },
+  {
+    "seed": 112,
+    "kind": "t3",
+    "epoch": 22,
+    "validation": {
+      "epoch": 22,
+      "acc": 0.9853137516688919,
+      "loss": 0.03641039505600929
+    },
+    "exported_accuracy": 0.9853137516688919,
+    "bytes": 7843
+  },
+  {
+    "seed": 112,
+    "kind": "t3a3",
+    "epoch": 60,
+    "validation": {
+      "epoch": 60,
+      "acc": 0.9826435246995995,
+      "loss": 0.10089339315891266
+    },
+    "exported_accuracy": 0.9826435246995995,
+    "bytes": 7843
+  },
+  {
+    "seed": 113,
+    "kind": "fp32",
+    "epoch": 4,
+    "validation": {
+      "epoch": 4,
+      "acc": 0.9813084112149533,
+      "loss": 0.0643129050731659
+    },
+    "exported_accuracy": 0.9813084112149533,
+    "bytes": 152746
+  },
+  {
+    "seed": 113,
+    "kind": "int8",
+    "epoch": 4,
+    "validation": {
+      "epoch": 4,
+      "acc": 0.9799732977303071,
+      "loss": 0.06581445038318634
+    },
+    "exported_accuracy": 0.9799732977303071,
+    "bytes": 38506
+  },
+  {
+    "seed": 113,
+    "kind": "b1",
+    "epoch": 41,
+    "validation": {
+      "epoch": 41,
+      "acc": 0.9732977303070761,
+      "loss": 0.0735493153333664
+    },
+    "exported_accuracy": 0.9732977303070761,
+    "bytes": 5186
+  },
+  {
+    "seed": 113,
+    "kind": "tw",
+    "epoch": 29,
+    "validation": {
+      "epoch": 29,
+      "acc": 0.9746328437917223,
+      "loss": 0.06481342017650604
+    },
+    "exported_accuracy": 0.9746328437917223,
+    "bytes": 8043
+  },
+  {
+    "seed": 113,
+    "kind": "t3",
+    "epoch": 36,
+    "validation": {
+      "epoch": 36,
+      "acc": 0.9732977303070761,
+      "loss": 0.068365179002285
+    },
+    "exported_accuracy": 0.9732977303070761,
+    "bytes": 7843
+  },
+  {
+    "seed": 113,
+    "kind": "t3a3",
+    "epoch": 20,
+    "validation": {
+      "epoch": 20,
+      "acc": 0.9666221628838452,
+      "loss": 0.13419093191623688
+    },
+    "exported_accuracy": 0.9666221628838452,
+    "bytes": 7843
+  },
+  {
+    "seed": 114,
+    "kind": "fp32",
+    "epoch": 9,
+    "validation": {
+      "epoch": 9,
+      "acc": 0.9853137516688919,
+      "loss": 0.0357346273958683
+    },
+    "exported_accuracy": 0.9853137516688919,
+    "bytes": 152746
+  },
+  {
+    "seed": 114,
+    "kind": "int8",
+    "epoch": 9,
+    "validation": {
+      "epoch": 9,
+      "acc": 0.9839786381842457,
+      "loss": 0.0363689586520195
+    },
+    "exported_accuracy": 0.9839786381842457,
+    "bytes": 38506
+  },
+  {
+    "seed": 114,
+    "kind": "b1",
+    "epoch": 57,
+    "validation": {
+      "epoch": 57,
+      "acc": 0.9746328437917223,
+      "loss": 0.07072703540325165
+    },
+    "exported_accuracy": 0.9746328437917223,
+    "bytes": 5186
+  },
+  {
+    "seed": 114,
+    "kind": "tw",
+    "epoch": 30,
+    "validation": {
+      "epoch": 30,
+      "acc": 0.9826435246995995,
+      "loss": 0.04672955349087715
+    },
+    "exported_accuracy": 0.9826435246995995,
+    "bytes": 8043
+  },
+  {
+    "seed": 114,
+    "kind": "t3",
+    "epoch": 31,
+    "validation": {
+      "epoch": 31,
+      "acc": 0.9826435246995995,
+      "loss": 0.04647189378738403
+    },
+    "exported_accuracy": 0.9826435246995995,
+    "bytes": 7843
+  },
+  {
+    "seed": 114,
+    "kind": "t3a3",
+    "epoch": 29,
+    "validation": {
+      "epoch": 29,
+      "acc": 0.9559412550066756,
+      "loss": 0.1054232195019722
+    },
+    "exported_accuracy": 0.9559412550066756,
+    "bytes": 7843
+  },
+  {
+    "seed": 115,
+    "kind": "fp32",
+    "epoch": 26,
+    "validation": {
+      "epoch": 26,
+      "acc": 0.9933244325767691,
+      "loss": 0.017949674278497696
+    },
+    "exported_accuracy": 0.9933244325767691,
+    "bytes": 152746
+  },
+  {
+    "seed": 115,
+    "kind": "int8",
+    "epoch": 25,
+    "validation": {
+      "epoch": 25,
+      "acc": 0.9919893190921228,
+      "loss": 0.01848403736948967
+    },
+    "exported_accuracy": 0.9919893190921228,
+    "bytes": 38506
+  },
+  {
+    "seed": 115,
+    "kind": "b1",
+    "epoch": 53,
+    "validation": {
+      "epoch": 53,
+      "acc": 0.9799732977303071,
+      "loss": 0.0413459949195385
+    },
+    "exported_accuracy": 0.9799732977303071,
+    "bytes": 5186
+  },
+  {
+    "seed": 115,
+    "kind": "tw",
+    "epoch": 28,
+    "validation": {
+      "epoch": 28,
+      "acc": 0.9826435246995995,
+      "loss": 0.030929213389754295
+    },
+    "exported_accuracy": 0.9826435246995995,
+    "bytes": 8043
+  },
+  {
+    "seed": 115,
+    "kind": "t3",
+    "epoch": 29,
+    "validation": {
+      "epoch": 29,
+      "acc": 0.9853137516688919,
+      "loss": 0.031696807593107224
+    },
+    "exported_accuracy": 0.9853137516688919,
+    "bytes": 7843
+  },
+  {
+    "seed": 115,
+    "kind": "t3a3",
+    "epoch": 36,
+    "validation": {
+      "epoch": 36,
+      "acc": 0.9773030707610146,
+      "loss": 0.0935022160410881
+    },
+    "exported_accuracy": 0.9773030707610146,
+    "bytes": 7843
+  },
+  {
+    "seed": 116,
+    "kind": "fp32",
+    "epoch": 35,
+    "validation": {
+      "epoch": 35,
+      "acc": 0.9893190921228304,
+      "loss": 0.02631094679236412
+    },
+    "exported_accuracy": 0.9893190921228304,
+    "bytes": 152746
+  },
+  {
+    "seed": 116,
+    "kind": "int8",
+    "epoch": 25,
+    "validation": {
+      "epoch": 25,
+      "acc": 0.9919893190921228,
+      "loss": 0.028265854343771935
+    },
+    "exported_accuracy": 0.9919893190921228,
+    "bytes": 38506
+  },
+  {
+    "seed": 116,
+    "kind": "b1",
+    "epoch": 49,
+    "validation": {
+      "epoch": 49,
+      "acc": 0.9799732977303071,
+      "loss": 0.04118236526846886
+    },
+    "exported_accuracy": 0.9799732977303071,
+    "bytes": 5186
+  },
+  {
+    "seed": 116,
+    "kind": "tw",
+    "epoch": 50,
+    "validation": {
+      "epoch": 50,
+      "acc": 0.9893190921228304,
+      "loss": 0.03163844347000122
+    },
+    "exported_accuracy": 0.9893190921228304,
+    "bytes": 8043
+  },
+  {
+    "seed": 116,
+    "kind": "t3",
+    "epoch": 34,
+    "validation": {
+      "epoch": 34,
+      "acc": 0.9879839786381842,
+      "loss": 0.032376352697610855
+    },
+    "exported_accuracy": 0.9879839786381842,
+    "bytes": 7843
+  },
+  {
+    "seed": 116,
+    "kind": "t3a3",
+    "epoch": 24,
+    "validation": {
+      "epoch": 24,
+      "acc": 0.9719626168224299,
+      "loss": 0.10166134685277939
+    },
+    "exported_accuracy": 0.9719626168224299,
+    "bytes": 7843
+  },
+  {
+    "seed": 117,
+    "kind": "fp32",
+    "epoch": 60,
+    "validation": {
+      "epoch": 60,
+      "acc": 0.9826435246995995,
+      "loss": 0.038744110614061356
+    },
+    "exported_accuracy": 0.9826435246995995,
+    "bytes": 152746
+  },
+  {
+    "seed": 117,
+    "kind": "int8",
+    "epoch": 15,
+    "validation": {
+      "epoch": 15,
+      "acc": 0.9813084112149533,
+      "loss": 0.04257360100746155
+    },
+    "exported_accuracy": 0.9813084112149533,
+    "bytes": 38506
+  },
+  {
+    "seed": 117,
+    "kind": "b1",
+    "epoch": 50,
+    "validation": {
+      "epoch": 50,
+      "acc": 0.9732977303070761,
+      "loss": 0.06926968693733215
+    },
+    "exported_accuracy": 0.9732977303070761,
+    "bytes": 5186
+  },
+  {
+    "seed": 117,
+    "kind": "tw",
+    "epoch": 37,
+    "validation": {
+      "epoch": 37,
+      "acc": 0.9799732977303071,
+      "loss": 0.05823090672492981
+    },
+    "exported_accuracy": 0.9799732977303071,
+    "bytes": 8043
+  },
+  {
+    "seed": 117,
+    "kind": "t3",
+    "epoch": 31,
+    "validation": {
+      "epoch": 31,
+      "acc": 0.9786381842456608,
+      "loss": 0.058304112404584885
+    },
+    "exported_accuracy": 0.9786381842456608,
+    "bytes": 7843
+  },
+  {
+    "seed": 117,
+    "kind": "t3a3",
+    "epoch": 60,
+    "validation": {
+      "epoch": 60,
+      "acc": 0.9626168224299065,
+      "loss": 0.11603667587041855
+    },
+    "exported_accuracy": 0.9626168224299065,
+    "bytes": 7843
+  },
+  {
+    "seed": 118,
+    "kind": "fp32",
+    "epoch": 8,
+    "validation": {
+      "epoch": 8,
+      "acc": 0.9853137516688919,
+      "loss": 0.038092002272605896
+    },
+    "exported_accuracy": 0.9853137516688919,
+    "bytes": 152746
+  },
+  {
+    "seed": 118,
+    "kind": "int8",
+    "epoch": 8,
+    "validation": {
+      "epoch": 8,
+      "acc": 0.9826435246995995,
+      "loss": 0.03841165453195572
+    },
+    "exported_accuracy": 0.9826435246995995,
+    "bytes": 38506
+  },
+  {
+    "seed": 118,
+    "kind": "b1",
+    "epoch": 43,
+    "validation": {
+      "epoch": 43,
+      "acc": 0.9759679572763685,
+      "loss": 0.05089058727025986
+    },
+    "exported_accuracy": 0.9759679572763685,
+    "bytes": 5186
+  },
+  {
+    "seed": 118,
+    "kind": "tw",
+    "epoch": 23,
+    "validation": {
+      "epoch": 23,
+      "acc": 0.9813084112149533,
+      "loss": 0.04021141678094864
+    },
+    "exported_accuracy": 0.9813084112149533,
+    "bytes": 8043
+  },
+  {
+    "seed": 118,
+    "kind": "t3",
+    "epoch": 21,
+    "validation": {
+      "epoch": 21,
+      "acc": 0.9813084112149533,
+      "loss": 0.04347597062587738
+    },
+    "exported_accuracy": 0.9813084112149533,
+    "bytes": 7843
+  },
+  {
+    "seed": 118,
+    "kind": "t3a3",
+    "epoch": 30,
+    "validation": {
+      "epoch": 30,
+      "acc": 0.9612817089452603,
+      "loss": 0.09880639612674713
+    },
+    "exported_accuracy": 0.9612817089452603,
+    "bytes": 7843
+  },
+  {
+    "seed": 119,
+    "kind": "fp32",
+    "epoch": 6,
+    "validation": {
+      "epoch": 6,
+      "acc": 0.9879839786381842,
+      "loss": 0.04044968634843826
+    },
+    "exported_accuracy": 0.9879839786381842,
+    "bytes": 152746
+  },
+  {
+    "seed": 119,
+    "kind": "int8",
+    "epoch": 24,
+    "validation": {
+      "epoch": 24,
+      "acc": 0.9893190921228304,
+      "loss": 0.03475930169224739
+    },
+    "exported_accuracy": 0.9893190921228304,
+    "bytes": 38506
+  },
+  {
+    "seed": 119,
+    "kind": "b1",
+    "epoch": 55,
+    "validation": {
+      "epoch": 55,
+      "acc": 0.9786381842456608,
+      "loss": 0.05085854232311249
+    },
+    "exported_accuracy": 0.9786381842456608,
+    "bytes": 5186
+  },
+  {
+    "seed": 119,
+    "kind": "tw",
+    "epoch": 55,
+    "validation": {
+      "epoch": 55,
+      "acc": 0.9813084112149533,
+      "loss": 0.0412956066429615
+    },
+    "exported_accuracy": 0.9813084112149533,
+    "bytes": 8043
+  },
+  {
+    "seed": 119,
+    "kind": "t3",
+    "epoch": 36,
+    "validation": {
+      "epoch": 36,
+      "acc": 0.9826435246995995,
+      "loss": 0.042142003774642944
+    },
+    "exported_accuracy": 0.9826435246995995,
+    "bytes": 7843
+  },
+  {
+    "seed": 119,
+    "kind": "t3a3",
+    "epoch": 27,
+    "validation": {
+      "epoch": 27,
+      "acc": 0.9626168224299065,
+      "loss": 0.11749128252267838
+    },
+    "exported_accuracy": 0.9626168224299065,
+    "bytes": 7843
+  },
+  {
+    "seed": 120,
+    "kind": "fp32",
+    "epoch": 42,
+    "validation": {
+      "epoch": 42,
+      "acc": 0.9839786381842457,
+      "loss": 0.03401264548301697
+    },
+    "exported_accuracy": 0.9839786381842457,
+    "bytes": 152746
+  },
+  {
+    "seed": 120,
+    "kind": "int8",
+    "epoch": 44,
+    "validation": {
+      "epoch": 44,
+      "acc": 0.986648865153538,
+      "loss": 0.03400883823633194
+    },
+    "exported_accuracy": 0.986648865153538,
+    "bytes": 38506
+  },
+  {
+    "seed": 120,
+    "kind": "b1",
+    "epoch": 36,
+    "validation": {
+      "epoch": 36,
+      "acc": 0.9773030707610146,
+      "loss": 0.04889078438282013
+    },
+    "exported_accuracy": 0.9773030707610146,
+    "bytes": 5186
+  },
+  {
+    "seed": 120,
+    "kind": "tw",
+    "epoch": 23,
+    "validation": {
+      "epoch": 23,
+      "acc": 0.9786381842456608,
+      "loss": 0.041247423738241196
+    },
+    "exported_accuracy": 0.9786381842456608,
+    "bytes": 8043
+  },
+  {
+    "seed": 120,
+    "kind": "t3",
+    "epoch": 29,
+    "validation": {
+      "epoch": 29,
+      "acc": 0.9799732977303071,
+      "loss": 0.04022267833352089
+    },
+    "exported_accuracy": 0.9799732977303071,
+    "bytes": 7843
+  },
+  {
+    "seed": 120,
+    "kind": "t3a3",
+    "epoch": 37,
+    "validation": {
+      "epoch": 37,
+      "acc": 0.9799732977303071,
+      "loss": 0.07735335826873779
+    },
+    "exported_accuracy": 0.9799732977303071,
+    "bytes": 7843
+  }
+]

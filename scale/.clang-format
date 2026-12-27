@@ -1,0 +1,6 @@
+BasedOnStyle: LLVM
+ColumnLimit: 105
+IndentWidth: 4
+SortIncludes: Never
+AllowShortFunctionsOnASingleLine: InlineOnly
+AllowShortIfStatementsOnASingleLine: WithoutElse

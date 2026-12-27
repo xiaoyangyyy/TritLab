@@ -1,0 +1,61 @@
+{
+  "format": "TLKB4",
+  "inputs": [
+    "badge",
+    "hazard",
+    "waiver"
+  ],
+  "rules": [
+    {
+      "id": "can_enter",
+      "head": "review",
+      "expr": {
+        "all": [
+          "badge",
+          {
+            "not": "hazard"
+          }
+        ]
+      },
+      "then": 1
+    },
+    {
+      "id": "manual",
+      "head": "review",
+      "expr": "waiver",
+      "then": 1
+    },
+    {
+      "id": "stop",
+      "head": "review",
+      "expr": "hazard",
+      "then": -1
+    },
+    {
+      "id": "absent",
+      "head": "review",
+      "expr": {
+        "not": "badge"
+      },
+      "then": -1
+    }
+  ],
+  "goal": "review",
+  "observations": [
+    {
+      "name": "badge",
+      "source": "reader",
+      "value": 1
+    },
+    {
+      "name": "hazard",
+      "source": "front",
+      "value": 1
+    },
+    {
+      "name": "waiver",
+      "source": "human",
+      "value": 1
+    }
+  ]
+}

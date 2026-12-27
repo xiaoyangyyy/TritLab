@@ -1,0 +1,31 @@
+{
+  "truth": {
+    "formula": {
+      "rows": 27,
+      "engines": 3,
+      "nodes": 5,
+      "mismatches": 0
+    },
+    "parcel": {
+      "rows": 81,
+      "engines": 3,
+      "nodes": 5,
+      "mismatches": 0
+    },
+    "review": {
+      "rows": 27,
+      "engines": 3,
+      "nodes": 4,
+      "mismatches": 0
+    }
+  },
+  "random_graphs": 1000,
+  "seed": 17004,
+  "python_engines": 3,
+  "node_engines": 2,
+  "nodes": 6903,
+  "conflicts": 827,
+  "interventions": 1788,
+  "python_instructions": 663624,
+  "errors": 0
+}

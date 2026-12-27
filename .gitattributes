@@ -1,0 +1,12 @@
+# Reproducible corpus, portable models and SHA-256 manifests are byte-exact.
+* -text
+*.npz binary
+*.tdl binary
+*.tln binary
+*.trm binary
+*.slot binary
+*.png binary
+*.jpg binary
+**/TritLab*.html -diff
+**/results.json -diff
+**/SHA256SUMS -diff

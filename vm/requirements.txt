@@ -1,0 +1,2 @@
+# Optional. The CPU, TASM, command-line demos and portable T3 inference use only the standard library.
+numpy>=1.26,<3

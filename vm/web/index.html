@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>TritLab · 三进制计算实验室</title>
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<svg aria-hidden="true" style="display:none"><defs id="icons"></defs></svg>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="#mind" title="回到认知实验室">
+      <svg width="34" height="35" viewBox="0 0 36 36" aria-hidden="true">
+        <path fill="#52e3ca" d="M18 1 34 9.7 18 18.5 2 9.7Z"/>
+        <path fill="#16b99f" d="M2 13.4 16.4 21.3 16.4 35 2 27Z"/>
+        <path fill="#96f0dc" d="M19.6 21.3 34 13.4 34 27 19.6 35Z"/>
+        <path fill="#102531" d="M18 6.2 24.3 9.7 18 13.1 11.7 9.7Z"/>
+      </svg>TritLab <span class="version">__VER__</span>
+    </a>
+    <nav id="nav" aria-label="主导航">
+      <a href="#mind"><i data-icon="pulse"></i>认知实验室</a>
+      <a href="#cpu"><i data-icon="chip"></i>处理器</a>
+      <a href="#digits"><i data-icon="grid"></i>手写识别</a>
+      <a href="#train"><i data-icon="network"></i>训练场</a>
+      <a href="#compare"><i data-icon="chart"></i>对照实验</a>
+    </nav>
+    <div class="top-end"><span class="online"><b></b>本地运行</span>
+      <button class="bare" id="guide"><i data-icon="book"></i> 指令手册</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+<!--__MIND__-->
+<section class="view" id="cpu">
+  <div class="page-title">
+    <div><h1>处理器调试台</h1><span class="subtitle" id="cpuSubtitle"></span></div>
+    <div class="controls">
+      <button id="reset" title="重新开始，保留输入" aria-label="重新开始"><i data-icon="reset"></i>重置</button>
+      <button id="back" title="撤销上一步 (Shift + F10)" aria-label="回退一步"><i data-icon="back"></i>回退</button>
+      <button id="step" title="单步执行 (F10)"><i data-icon="step"></i>单步</button>
+      <button id="run" class="primary" title="运行或暂停 (Ctrl + Enter)"><i data-icon="play"></i>运行</button>
+    </div>
+  </div>
+  <div class="toolbar card">
+    <div class="field"><label for="example">程序</label><select id="example"></select></div>
+    <span class="rule"></span>
+    <div class="field"><label for="base">架构</label><select id="base"><option value="3">平衡三进制</option><option value="2">二进制补码</option></select></div>
+    <div class="field"><label for="overflow">溢出</label><select id="overflow"><option value="auto">跟随程序</option><option value="wrap">回绕</option><option value="sat">饱和</option><option value="trap">中断</option></select></div>
+    <div class="field"><label for="speed">速度</label><select id="speed"><option value="500">2 步 / 秒</option><option value="125">8 步 / 秒</option><option value="0" selected>全速</option></select></div>
+    <div class="cpu-state"><span id="cpuStatus" class="pill"></span><span id="stepCount"></span></div>
+  </div>
+  <div id="cpuError" class="alert" hidden></div>
+  <div class="cpu-layout">
+    <article class="editor card">
+      <div class="card-head"><span class="heading"><i data-icon="code"></i>TASM 程序</span>
+        <div class="actions">
+          <button id="import" class="icon-btn" title="打开 .tasm 文件" aria-label="打开汇编文件"><i data-icon="folder"></i></button>
+          <input id="upload" type="file" accept=".tasm,.txt" hidden>
+          <button id="saveCode" class="icon-btn" title="保存当前程序及输入" aria-label="下载汇编文件"><i data-icon="save"></i></button>
+          <button class="minor" id="edit"><i data-icon="pen"></i>编辑</button>
+        </div>
+      </div>
+      <div id="source" class="code-scroll" aria-label="指令列表"></div>
+      <div class="code-foot"><span id="breakTip">点击行号设置断点</span><span id="pcText"></span></div>
+    </article>
+    <article class="card registers">
+      <div class="card-head"><span class="heading"><i data-icon="chip"></i>寄存器</span>
+        <div id="legend" class="legend"></div>
+      </div>
+      <div id="registerTable"></div>
+      <div class="acc-block" id="acc"></div>
+      <div class="flags" id="flags"></div>
+    </article>
+    <div class="side">
+      <article class="card output">
+        <div class="card-head"><span class="heading"><i data-icon="pulse"></i><span id="outTitle">动作决策</span></span><span class="tag" id="outTag">OUT</span></div>
+        <div id="decision"></div>
+      </article>
+      <article class="card log">
+        <div class="card-head"><span class="heading"><i data-icon="history"></i>执行轨迹</span><button id="traceDownload" class="icon-btn" title="下载最近的执行轨迹" aria-label="下载轨迹"><i data-icon="save"></i></button></div>
+        <div id="trace"></div>
+      </article>
+    </div>
+  </div>
+  <article class="card memory">
+    <div class="card-head"><span class="heading"><i data-icon="ram"></i>数据内存 <span class="tag" id="memSize"></span></span>
+      <div class="actions"><span class="muted small">点击数值修改初始输入</span><label class="go">M <input id="addr" type="number" min="0" value="0" aria-label="定位内存地址"></label>
+        <button class="icon-btn" id="prevMem" aria-label="上一页"><i data-icon="left"></i></button>
+        <button class="icon-btn" id="nextMem" aria-label="下一页"><i data-icon="right"></i></button>
+      </div>
+    </div>
+    <div id="cells"></div>
+    <div id="memFoot"></div>
+  </article>
+</section>
+
+<section class="view" id="digits" hidden>
+  <div class="page-title"><div><h1>手写数字识别</h1><span class="subtitle">在 8 × 8 灰度画布上写一个数字，观察每一层如何响应。</span></div>
+    <div class="controls"><button id="mistake">下一张错例</button><button id="randomDigit"><i data-icon="shuffle"></i>换个样本</button><button class="primary" id="toVM"><i data-icon="chip"></i>送入处理器</button></div>
+  </div>
+  <div class="digit-layout">
+    <article class="card">
+      <div class="card-head"><span class="heading">输入图像</span><span id="digitMeta" class="tag"></span></div>
+      <div class="pad"><canvas id="pixel" width="384" height="384" aria-label="手写数字画板"></canvas>
+      <div class="paint-options"><button id="pencil" class="minor active"><i data-icon="pen"></i>画笔</button><button id="eraser" class="minor"><i data-icon="eraser"></i>橡皮</button><button id="clearDigit" class="minor">清空</button></div>
+      <p class="small muted">按标签载入测试图像</p><div id="digitSamples"></div>
+      <form id="indexForm"><label>测试集编号 <input id="sampleIndex" type="number" min="0" max="1796" value="0" required></label><button class="minor" type="submit">载入</button></form></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><span class="heading">网络激活</span><select id="modelName" aria-label="选择网络"></select></div>
+      <div id="layers" class="pad"></div>
+    </article>
+    <article class="card"><div class="card-head"><span class="heading">分类结果</span><span class="tag" id="modelTag"></span></div>
+      <div class="pad" id="prediction"></div></article>
+  </div>
+  <article class="card gap-top"><div class="card-head"><span class="heading">六个模型的判断</span><span class="small muted">单击模型查看激活</span></div><div id="votes"></div></article>
+  <p class="note">模型均用同一训练集训练，随机种子为 17。示例来自 UCI Optdigits 官方测试集。手写画布没有自动对齐，居中书写更接近训练数据。只有整数激活模型可直接送入处理器。</p>
+</section>
+
+<section class="view" id="train" hidden>
+  <div class="page-title"><div><h1>多层网络训练场</h1><span class="subtitle">让三值网络和 FP32 从相同的初始权重出发，学习区分两类点。</span></div>
+    <div class="controls"><button id="restartTrain"><i data-icon="reset"></i>重置</button><button id="onceTrain"><i data-icon="step"></i>训练一轮</button><button id="startTrain" class="primary"><i data-icon="play"></i>开始训练</button></div>
+  </div>
+  <div class="train-layout">
+    <article class="card"><div class="card-head"><span class="heading">训练设置</span><span class="tag">本机计算</span></div>
+      <div id="config" class="pad">
+        <label>数据分布<select id="dataset"><option value="moons">双月</option><option value="ring">同心圆</option><option value="xor">异或</option></select></label>
+        <label>三值网络<select id="quant"><option value="t3">三值权重 · 整数激活</option><option value="t3a3">三值权重 · 三值激活</option></select></label>
+        <label>隐藏层<select id="hiddenSize"><option>16 × 8</option><option>24 × 12</option><option>8 × 4</option></select></label>
+        <div class="pair"><label>学习率<select id="rate"><option>0.01</option><option>0.003</option><option>0.03</option></select></label><label>随机种子<input id="seed" min="1" max="999999" value="17" type="number"></label></div>
+        <p class="muted small">改动参数后会重新初始化。每轮使用 384 个训练点，另有 128 个独立验证点。上限为 200 轮。</p>
+        <button id="trainVm"><i data-icon="chip"></i>送入处理器</button>
+      </div>
+    </article>
+    <article class="card"><div class="card-head"><span class="heading">三值网络</span><strong id="tAcc"></strong></div><div class="pad"><canvas width="440" height="400" id="tMap" aria-label="三值网络决策区域"></canvas><div id="tInfo" class="plot-foot"></div></div></article>
+    <article class="card"><div class="card-head"><span class="heading">FP32 基线</span><strong id="fAcc"></strong></div><div class="pad"><canvas width="440" height="400" id="fMap" aria-label="FP32 决策区域"></canvas><div id="fInfo" class="plot-foot"></div></div></article>
+  </div>
+  <article class="card gap-top"><div class="card-head"><span class="heading">验证集交叉熵<span id="epoch" class="tag"></span></span><span class="key"><b></b>三值网络<b></b>FP32</span></div><div id="lossPlot" class="plot"></div></article>
+  <p class="note">底色为预测类别，圆点为验证集的真实标签。点击图中任一点，再送入处理器即可追踪该点。输入为离散的 0～16 坐标。这里使用 JavaScript 做两分类教学实验，正式的手写识别对照见「对照实验」。</p>
+</section>
+
+<section class="view" id="compare" hidden>
+  <div class="page-title"><div><h1>三进制与二进制对照</h1><span class="subtitle">同一主机、同一数据划分、同一网络结构，10 组配对随机种子。</span></div>
+  <div class="controls"><button id="rawData"><i data-icon="save"></i>实验数据</button><button id="liveTest" class="primary"><i data-icon="play"></i>运行本机自检</button></div></div>
+  <div id="liveState" role="status" hidden></div>
+  <div id="findings"></div>
+  <article class="card gap-top">
+    <div class="card-head"><span class="heading">手写识别 · 独立测试集</span><span class="tag">64 → 64 → 32 → 10</span></div>
+    <div id="resultsTable" class="scroll-x"></div>
+    <p class="note">准确率为十次训练的均值 ± 样本标准差。相对差值使用同一个种子逐次相减。模型大小为含文件头、偏置和校验码的 TLN 文件实际大小，展开后内存按参数数组计。INT8 和二值一栏仅量化权重。</p>
+  </article>
+  <div class="dual gap-top">
+    <article class="card"><div class="card-head"><span class="heading">本机原生推理</span><span class="tag">C++ · AVX2</span></div><div class="pad" id="latencies"></div></article>
+    <article class="card"><div class="card-head"><span class="heading">处理器对照</span><span class="tag">同一工作负载</span></div><div class="pad" id="cpuTiming"></div></article>
+  </div>
+  <article class="card gap-top">
+    <div class="card-head"><span class="heading">两套模型在哪些图像上判断不同</span><span class="tag">种子 17</span></div>
+    <div class="pad" id="failures"></div>
+  </article>
+  <article class="card gap-top"><div class="card-head"><span class="heading">验证集准确率 · 种子 17</span><span class="key"><b></b>三值整数<b></b>FP32</span></div><div id="curvePlot" class="plot"></div></article>
+  <div class="note" id="protocol"></div>
+</section>
+</main>
+<footer class="wrap"><span>TRITLAB &nbsp;/&nbsp; CPU 0.2 &nbsp;·&nbsp; NET 0.3 &nbsp;·&nbsp; LOGIC __VER__</span><span>离线实验室 &nbsp;·&nbsp; 刷新前请导出更改</span></footer>
+<dialog id="modal"><div class="card-head"><span id="modalTitle" class="heading"></span><button class="icon-btn" id="closeModal" aria-label="关闭"><i data-icon="x"></i></button></div><div class="modal-content" id="modalBody"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script>/*__ENGINE__*/</script>
+<script>const DATA=/*__DATA__*/{};</script>
+<script>/*__UI__*/</script>
+</body>
+</html>

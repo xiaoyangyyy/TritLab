@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; base-uri 'none'">
+<title>TritLab · 深度网络对照实验</title>
+<style>__STYLE__</style>
+</head>
+<body>
+<header><div class="bar">
+<a class="brand" href="#overview" aria-label="TritLab 首页">
+<svg viewBox="0 0 40 40" width="35" height="35" aria-hidden="true">
+<path fill="#56e7c3" d="M20 2 37 11 20 20 3 11Z"/><path fill="#16baa3" d="M3 16 18 24 18 39 3 31Z"/><path fill="#a4fff1" d="M37 16 22 24 22 39 37 31Z"/><path fill="#102938" d="M20 7 27 11 20 15 13 11Z"/>
+</svg>
+TritLab <span class="badge">DEEP</span></a>
+<span class="bar-name">深度网络实验室</span>
+<span class="offline"><span></span> 本地运行</span>
+<a href="#notes" class="manual">方法与数据</a>
+</div></header>
+<main id="overview">
+<div class="intro">
+<div><div class="eyebrow">TRITLAB &nbsp;/&nbsp; 深度学习对照</div>
+<h1>把权重变成三值，会得到什么？</h1>
+<p>固定网络宽度，再限制文件大小。分开看精度、空间和速度。</p></div>
+<button class="download" id="download" type="button">↓ 导出实测 CSV</button>
+</div>
+<nav id="tabs" class="tabs" aria-label="实验任务">
+<button type="button" data-task="gpt" aria-pressed="true"><b>Transformer</b><span>字符预测</span></button>
+<button type="button" data-task="cnn" aria-pressed="false"><b>CNN</b><span>图像分类</span></button>
+<button type="button" data-task="gcn" aria-pressed="false"><b>GNN</b><span>论文分类</span></button>
+<button type="button" data-task="logic" aria-pressed="false"><b>组合推理</b><span>v0.5 复测</span></button>
+</nav>
+<noscript>本地实验需要 JavaScript，请用浏览器打开文件。</noscript>
+<div id="error" hidden role="alert"></div>
+<section id="content" aria-label="对照实验"></section>
+<section id="notes" class="panel notes">
+<h2>怎样读这组数据</h2>
+<div class="explain">
+<div><h3>同宽度看精度代价</h3><p>同一结构使用匹配的初始主权重、数据和训练步数。所有激活和训练主参数保留浮点。T3 在此仅指矩阵和卷积核采用三值代码与通道缩放，与 v0.5 的整数激活 T3 设置不同。</p></div>
+<div><h3>同上限看空间取舍</h3><p>字符预测统一限制模型文件不超过 133,000 字节。针对每种格式，取可被 4 整除的最大宽度。更宽的模型有更多参数和计算，运行内存还包括缓存及输入。</p></div>
+<div><h3>平均值与单次试算</h3><p>对照表为配对种子的均值，差值区间用种子间波动估计。演示固定 101 号种子。字符和图片在浏览器中实时计算，图网络和组合推理使用离线保存的实测结果。</p></div>
+</div>
+<details><summary>格式与训练方式</summary><div class="details-body">
+<p><strong>FP32</strong> 为常规浮点网络。<strong>FP16</strong> 是将训练完成的 FP32 参数以半精度存盘，再读回浮点计算。<strong>W8、W4</strong> 为有符号对称 8 位、4 位权重，<strong>B1</strong> 只保留正负号。<strong>T3</strong> 的代码为 −1、0、+1，每个输出通道另存缩放系数。</p>
+<p>除 FP16、直接转换和校准外，同宽各模型均独立训练。训练时前向使用对应权重，反向采用直通估计。T3 把绝对值不超过该行平均绝对值 0.7 倍的权重置零，缩放为其余权重的平均绝对值。W8、W4 用绝对最大值确定缩放。词嵌入、归一化、偏置和位置表保留浮点。直接转换对 FP32 进行一次三值化。CNN 另测只用 1,024 张训练图重新估计批归一化统计量。</p>
+<p>文件包括存储头、参数、缩放和推理所需统计量。T3 在文件中每字节打包 5 个代码。网页解码到浮点再计算，所列速度来自单独的本地基准。CPU 专用解码器使用 2 位三值布局，T3+A8 另将每次线性层的输入量化为 8 位。未测试原生三进制硬件或能耗。</p>
+</div></details>
+<details><summary>抽样、区间与限制</summary><div class="details-body">
+<p>文本与图像按 6 个训练种子取均值。Cora 按 20 组数据划分与初始化取均值。每组只用验证集选步，再用测试集评价。组合题按 v0.5 的 20 个种子固定训练轮数。差值区间为约 95% 的配对 t 区间，只有训练随机性和相应划分的含义。重复使用的样本、字符和图节点不能当作独立实验。未校正多重比较。</p>
+<p>字符困惑度为平均负对数似然的指数，按每个种子先求再平均。它衡量下一个字符的概率分配。不同分词方式的困惑度不能直接比较。短上下文字符模型的表现不代表大语言模型的推理能力。完整参数、命令、配对结果和运行时误差见配套源码包与报告。</p>
+</div></details>
+<details><summary>数据来源与许可</summary><div class="details-body">
+<p>英文剧本文本来自 <a href="https://github.com/karpathy/char-rnn/tree/master/data/tinyshakespeare" target="_blank" rel="noopener noreferrer">Tiny Shakespeare</a>。服饰样本来自 Zalando 的 <a href="https://github.com/zalandoresearch/fashion-mnist" target="_blank" rel="noopener noreferrer">Fashion-MNIST</a>。引文网络为 <a href="https://linqs.org/datasets/" target="_blank" rel="noopener noreferrer">LINQS Cora</a>。组合推理复用了 TritLab v0.5 从 <a href="https://doi.org/10.24432/C50P49" target="_blank" rel="noopener noreferrer">UCI Optdigits</a> 提取的表示，数据作者 E. Alpaydin 与 C. Kaynak，1998，按 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> 使用。预测与分析由 TritLab 生成。外部链接仅在点击时打开。</p>
+<pre>__LICENSE__</pre></div></details>
+</section>
+<footer><span>TRITLAB &nbsp; / &nbsp; DEEP</span><span>离线实验 · 结果保存在本机文件中</span></footer>
+</main>
+<script id="data" type="application/json">__PAYLOAD__</script>
+<script>__ENGINE__</script>
+<script>(function () {
+__VIEWS__
+})();</script>
+</body></html>

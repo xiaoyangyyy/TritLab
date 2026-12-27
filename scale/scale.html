@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; worker-src blob:; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; base-uri 'none'">
+<title>TritLab Scale · 三值 Transformer 规模实验</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header class="top">
+<div class="bar frame">
+<a class="brand" href="#compare" aria-label="TritLab 对比首页">
+<svg width="35" height="35" viewBox="0 0 40 40" aria-hidden="true">
+<path fill="#52e6bc" d="M20 2 37 11 20 20 3 11Z"/><path fill="#13af9d" d="M3 16 18 24 18 39 3 31Z"/>
+<path fill="#a2fcec" d="M37 16 22 24 22 39 37 31Z"/><path fill="#102938" d="M20 7 27 11 20 15 13 11Z"/></svg>
+TritLab <span>SCALE</span></a>
+<nav id="nav" aria-label="实验室">
+<a href="#compare">对比结果</a><a href="#learning">学习曲线</a><a href="#memory">显存实测</a><a href="#try">试用模型</a>
+</nav>
+<a class="method" href="#method">实验方法 <span aria-hidden="true">↘</span></a>
+</div>
+</header>
+<main class="frame">
+<noscript>请使用开启 JavaScript 的浏览器打开本地文件。</noscript>
+<div id="error" hidden role="alert"></div>
+<section class="intro" aria-labelledby="title">
+<div>
+<div class="eyebrow"><span class="lamp"></span><span id="status"></span></div>
+<h1 id="title">模型越大，三值权重的优势越明显吗？</h1>
+<p id="lead"></p>
+</div>
+<div class="export">
+<button type="button" id="download" aria-haspopup="true" aria-expanded="false" aria-controls="files">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>导出数据
+<span class="chevron"></span></button>
+<div class="filelist" id="files" hidden></div>
+</div>
+</section>
+<div id="settings" class="settings">
+<div class="seg" id="basis" role="group" aria-label="对比条件">
+<button data-kind="width" type="button">同参数量</button>
+<button data-kind="slot" type="button">同存储上限</button>
+</div>
+<label class="field">参照模型 <select id="baseline" aria-label="参照模型"></select></label>
+<label class="field range-field">查看档位 <select id="level" aria-label="查看档位"></select></label>
+</div>
+<div id="stage"></div>
+<section id="method" class="paper notes" aria-label="实验方法">
+<div class="section-head">
+<h2>怎样理解这组测量</h2>
+<span class="sub">TritLab · Scale</span>
+</div>
+<div class="notes-grid">
+<div><h3>同参数量</h3><p>三个解码块、四个注意力头，输入输出共享词嵌入。只改变隐藏宽度，同宽度五种格式的初始主权重、样本顺序、掩码和训练策略一致。</p></div>
+<div><h3>同存储上限</h3><p>每种格式选能装下的最宽模型，宽度步长为 8。文件头、嵌入、归一化、缩放因子和末尾编码都计入。固定槽中剩余字节补零，表内模型大小只列有效字节。</p></div>
+<div><h3>固定训练预算</h3><p>每个模型训练 2,400 步，每步 16 段，每段 64 个预测目标。大模型分给每个参数的训练量更少。结论限于短上下文英文字符预测，无法直接推断通用大语言模型的表现。</p></div>
+</div>
+<details><summary>五种格式究竟用了什么计算精度？</summary>
+<p>FP32 用单精度矩阵乘法。FP16 在训练和推理中使用半精度乘法、单精度累加。INT8、INT4 和三值 T3 按输出行量化 12 个投影矩阵，每步重新生成量化权重，用直通估计器反向传播。量化训练仍使用 FP16 乘法和 FP32 主权重、梯度及 AdamW 状态。归一化、残差、注意力得分与 softmax 使用 FP32。</p>
+<p>INT8 和 INT4 使用 ±127 和 ±7 的对称范围。三值代码为 −1、0、+1，阈值是每行平均绝对值的 0.7 倍，缩放取保留项的平均绝对值。每字节打包 5 个三值或 2 个 INT4 权重。量化模型的词嵌入、位置表、归一化和缩放保留单精度。FP16 文件里全部参数用半精度保存。</p>
+</details>
+<details><summary>吞吐、解码和显存怎么测？</summary>
+<p>设备为 NVIDIA GeForce RTX 3070 Laptop GPU。训练前 10 步计入学习，从第 11 步开始用 CUDA 事件统计完整更新，包含设备端批次采样、权重量化、前后向、裁剪和优化。稳定吞吐排除验证、导出和散热等待。完整训练耗时另行保存。每次推理速度取预热后七组的中位数，再跨种子汇总。</p>
+<p>整段预填充一次处理 16 × 64 个字符，低位矩阵按层解包为半精度后运算。逐字解码使用 1 路输入、3 层 KV 缓存，GPU 直接读取压缩权重，按全部 64 步平均。计时包含词表输出，不含主机往返、采样、磁盘加载或界面绘制。不同路径没有原生三进制芯片参与。</p>
+<p>工作区显示每阶段实际向 CUDA 一次分配并复用的峰值，包括权重、缓冲、对齐和显式库工作区。另用 Windows 独立进程重放，读取进程独占显存计数器，计入 CUDA 上下文等额外占用。计数器在同步点采样，可能遗漏短时波动。不同驱动与库会改变数值。</p>
+</details>
+<details><summary>如何选模型、看误差和判断趋势？</summary>
+<p>每 200 步计算完整验证段的平均负对数似然，选择最低点，再打包并回读。每次测试使用 111,488 个目标字符。BPC 是每个字符的平均负对数概率，以 2 为底。困惑度为 2 的 BPC 次方。表中困惑度由六个训练种子的平均 BPC 换算，准确率取算术均值，速度取中位数。</p>
+<p>质量差定义为三值减去参照。每个种子分别拟合差值对规模以 2 为底的对数的斜率，再计算配对均值和双侧 95% t 区间。图中的区间只表示六个种子间的波动。它不覆盖不同数据、模型家族、硬件或多重比较。完整斜率、逐种子结果和时间记录可在右上角导出。</p>
+<p id="scope-note"></p>
+</details>
+<details><summary>语料和复核</summary>
+<p>沿用 <a href="https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt" target="_blank" rel="noopener noreferrer">Tiny Shakespeare</a>，按原始顺序分为 80% 训练、10% 验证、10% 测试。词表由训练段确定。该测试段在 TritLab 早期版本中也用过。跨作者评测采用 <a href="https://www.gutenberg.org/ebooks/98" target="_blank" rel="noopener noreferrer">狄更斯《双城记》</a> 的正文开头，做标点和重音归一化，将词表外字符替换为空格。它只用于最终评测。</p>
+<p id="audit-text"></p>
+</details>
+</section>
+<footer><span>TRITLAB &nbsp; / &nbsp; SCALE</span><span>离线实验 · 数据与输入保留在本机</span></footer>
+</main>
+<script id="records" type="application/json">@@DATA@@</script>
+<script id="weights" type="application/json">@@WEIGHTS@@</script>
+<script type="text/plain" id="engine">@@ENGINE@@</script>
+<script>
+"use strict";
+@@APP@@
+</script>
+</body>
+</html>

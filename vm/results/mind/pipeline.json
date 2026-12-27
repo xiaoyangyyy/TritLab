@@ -1,0 +1,35 @@
+{
+  "sources": {
+    "rows": 81,
+    "engines": 3,
+    "nodes": 5,
+    "mismatches": 0
+  },
+  "formula": {
+    "rows": 27,
+    "engines": 3,
+    "nodes": 5,
+    "mismatches": 0
+  },
+  "signed": {
+    "rows": 27,
+    "engines": 3,
+    "nodes": 4,
+    "mismatches": 0
+  },
+  "completions": 27,
+  "errors": 0,
+  "pipeline": {
+    "samples": 1797,
+    "instructions": 512,
+    "engines": [
+      "fast",
+      "int64",
+      "exact"
+    ],
+    "rule_cases": 204,
+    "hidden_values": 57504,
+    "outputs": 5391,
+    "errors": 0
+  }
+}

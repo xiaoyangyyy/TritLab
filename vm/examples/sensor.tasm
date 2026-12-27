@@ -1,0 +1,21 @@
+; 三路传感器与证据门控
+.word 0 1
+.array 1  128 73 26
+.array 4  1 -1 1
+LD    R0, 0
+LD    R1, 1
+LD    R2, 2
+LD    R3, 3
+KNOWN R4, R0
+JN    R4, done
+JN    R0, veto
+TDOT  1, 4, 3
+ACC   R5
+SIGN  R6, R5
+JMP   done
+veto:
+  LI  R6, -1
+done:
+  ST  R6, 7
+  OUT R6
+  HALT

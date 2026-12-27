@@ -1,0 +1,24 @@
+{
+  "verified_runs": 504,
+  "retained_models": 15,
+  "trained_targets": 1238630400,
+  "per_split_predictions": 56189952,
+  "max_reload_gap": 0.0,
+  "kv_max_tv": 9.177313118659172e-05,
+  "kv_mean_tv": 3.5151712354310315e-05,
+  "kv_top1_agreement": 0.999937996031746,
+  "kv_tokens": 32256,
+  "validation_points": 6048,
+  "training_updates": 1209600,
+  "sum_run_hours": 8.09423143919444,
+  "min_start": "2026-12-26T15:31:28+00:00",
+  "max_finish": "2026-12-27T10:32:48+00:00",
+  "data_seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106
+  ]
+}

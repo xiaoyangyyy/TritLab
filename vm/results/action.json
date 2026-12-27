@@ -1,0 +1,40 @@
+{
+  "synthetic": true,
+  "search": 27,
+  "training": 1024,
+  "vm_checked": 1024,
+  "original": {
+    "weights": [
+      1,
+      -1,
+      0
+    ],
+    "total": 512,
+    "unknown": 97,
+    "rejected": 92,
+    "stayed": 247,
+    "switched": 76,
+    "budget": 76,
+    "better": 64,
+    "worse": 5,
+    "ties": 7,
+    "gain": 526
+  },
+  "learned": {
+    "weights": [
+      1,
+      -1,
+      1
+    ],
+    "total": 512,
+    "unknown": 97,
+    "rejected": 92,
+    "stayed": 247,
+    "switched": 76,
+    "budget": 76,
+    "better": 76,
+    "worse": 0,
+    "ties": 0,
+    "gain": 635
+  }
+}

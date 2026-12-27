@@ -1,0 +1,22 @@
+; M[0] 证据 +1 支持 / 0 未知 / −1 否决
+.word 0 1
+.array 1  7 4 2
+.array 4  1 -1 1
+
+LD R0, 0
+KNOWN R1, R0
+JN R1, defer
+JN R0, reject
+TDOT 1, 4, 3
+ACC R2
+SIGN R3, R2
+JMP done
+defer:
+  LI R3, 0
+  JMP done
+reject:
+  LI R3, -1
+done:
+  ST R3, 7
+  OUT R3
+  HALT

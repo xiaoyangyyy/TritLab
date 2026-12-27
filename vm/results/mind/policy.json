@@ -1,0 +1,181 @@
+{
+  "format": "TLKB4",
+  "inputs": [
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006",
+    "S007",
+    "S008",
+    "S009",
+    "S010",
+    "S011",
+    "S012",
+    "S013",
+    "S014",
+    "S015",
+    "S016",
+    "S017",
+    "S018",
+    "S019",
+    "S020",
+    "S021",
+    "S022",
+    "S023",
+    "S024",
+    "S025",
+    "S026",
+    "S027",
+    "S028",
+    "S029",
+    "S030",
+    "S031",
+    "S032",
+    "S033",
+    "S034",
+    "enabled"
+  ],
+  "goal": "action",
+  "rules": [
+    {
+      "id": "learn_S001",
+      "head": "route",
+      "expr": "S001",
+      "then": 1
+    },
+    {
+      "id": "learn_S002",
+      "head": "route",
+      "expr": "S002",
+      "then": -1
+    },
+    {
+      "id": "learn_S003",
+      "head": "route",
+      "expr": "S003",
+      "then": 1
+    },
+    {
+      "id": "learn_S004",
+      "head": "route",
+      "expr": "S004",
+      "then": -1
+    },
+    {
+      "id": "learn_S005",
+      "head": "route",
+      "expr": "S005",
+      "then": 1
+    },
+    {
+      "id": "learn_S007",
+      "head": "route",
+      "expr": "S007",
+      "then": -1
+    },
+    {
+      "id": "learn_S008",
+      "head": "route",
+      "expr": "S008",
+      "then": -1
+    },
+    {
+      "id": "learn_S010",
+      "head": "route",
+      "expr": "S010",
+      "then": -1
+    },
+    {
+      "id": "learn_S012",
+      "head": "route",
+      "expr": "S012",
+      "then": 1
+    },
+    {
+      "id": "learn_S013",
+      "head": "route",
+      "expr": "S013",
+      "then": -1
+    },
+    {
+      "id": "learn_S014",
+      "head": "route",
+      "expr": "S014",
+      "then": -1
+    },
+    {
+      "id": "learn_S016",
+      "head": "route",
+      "expr": "S016",
+      "then": -1
+    },
+    {
+      "id": "learn_S017",
+      "head": "route",
+      "expr": "S017",
+      "then": 1
+    },
+    {
+      "id": "learn_S022",
+      "head": "route",
+      "expr": "S022",
+      "then": -1
+    },
+    {
+      "id": "learn_S023",
+      "head": "route",
+      "expr": "S023",
+      "then": -1
+    },
+    {
+      "id": "learn_S024",
+      "head": "route",
+      "expr": "S024",
+      "then": 1
+    },
+    {
+      "id": "learn_S025",
+      "head": "route",
+      "expr": "S025",
+      "then": -1
+    },
+    {
+      "id": "learn_S026",
+      "head": "route",
+      "expr": "S026",
+      "then": 1
+    },
+    {
+      "id": "learn_S030",
+      "head": "route",
+      "expr": "S030",
+      "then": 1
+    },
+    {
+      "id": "learn_S031",
+      "head": "route",
+      "expr": "S031",
+      "then": -1
+    },
+    {
+      "id": "learn_S032",
+      "head": "route",
+      "expr": "S032",
+      "then": -1
+    },
+    {
+      "id": "gate",
+      "head": "action",
+      "expr": {
+        "all": [
+          "route",
+          "enabled"
+        ]
+      }
+    }
+  ],
+  "observations": [],
+  "revision": 0
+}

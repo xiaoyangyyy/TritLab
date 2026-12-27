@@ -1,0 +1,16 @@
+; 三值共识，不确定的输入会传播
+.word 0 1
+.word 1 0
+LD R0, 0
+LD R1, 1
+AND R2, R0, R1
+OR R3, R0, R1
+NOT R4, R1
+CONS R5, R0, R1
+KNOWN R6, R5
+OUT R2
+OUT R3
+OUT R4
+OUT R5
+OUT R6
+HALT

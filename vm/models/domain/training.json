@@ -1,0 +1,1922 @@
+[
+  {
+    "kind": "int8",
+    "seed": 101,
+    "domain": "digits",
+    "epoch": 53,
+    "validation": {
+      "epoch": 53,
+      "acc": 0.9902597402597403,
+      "loss": 0.05304308235645294
+    },
+    "bytes": 6842
+  },
+  {
+    "kind": "t3a3",
+    "seed": 101,
+    "domain": "digits",
+    "epoch": 35,
+    "validation": {
+      "epoch": 35,
+      "acc": 0.9772727272727273,
+      "loss": 0.07469528168439865
+    },
+    "bytes": 1516
+  },
+  {
+    "kind": "fp32",
+    "seed": 101,
+    "domain": "har",
+    "epoch": 57,
+    "validation": {
+      "epoch": 57,
+      "acc": 0.9906542056074766,
+      "loss": 0.0465945340692997
+    },
+    "bytes": 152746
+  },
+  {
+    "kind": "int8",
+    "seed": 101,
+    "domain": "har",
+    "epoch": 60,
+    "validation": {
+      "epoch": 60,
+      "acc": 0.7263017356475301,
+      "loss": 0.5010605454444885
+    },
+    "bytes": 38506
+  },
+  {
+    "kind": "b1",
+    "seed": 101,
+    "domain": "har",
+    "epoch": 50,
+    "validation": {
+      "epoch": 50,
+      "acc": 0.4993324432576769,
+      "loss": 0.8756633400917053
+    },
+    "bytes": 5186
+  },
+  {
+    "kind": "tw",
+    "seed": 101,
+    "domain": "har",
+    "epoch": 34,
+    "validation": {
+      "epoch": 34,
+      "acc": 0.4699599465954606,
+      "loss": 0.9139827489852905
+    },
+    "bytes": 8043
+  },
+  {
+    "kind": "t3",
+    "seed": 101,
+    "domain": "har",
+    "epoch": 38,
+    "validation": {
+      "epoch": 38,
+      "acc": 0.4699599465954606,
+      "loss": 0.928023636341095
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "t3a3",
+    "seed": 101,
+    "domain": "har",
+    "epoch": 12,
+    "validation": {
+      "epoch": 12,
+      "acc": 0.4993324432576769,
+      "loss": 0.7316816449165344
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "int8",
+    "seed": 102,
+    "domain": "digits",
+    "epoch": 39,
+    "validation": {
+      "epoch": 39,
+      "acc": 0.9902597402597403,
+      "loss": 0.05905211344361305
+    },
+    "bytes": 6842
+  },
+  {
+    "kind": "t3a3",
+    "seed": 102,
+    "domain": "digits",
+    "epoch": 46,
+    "validation": {
+      "epoch": 46,
+      "acc": 0.9772727272727273,
+      "loss": 0.06793545186519623
+    },
+    "bytes": 1516
+  },
+  {
+    "kind": "fp32",
+    "seed": 102,
+    "domain": "har",
+    "epoch": 37,
+    "validation": {
+      "epoch": 37,
+      "acc": 0.9839786381842457,
+      "loss": 0.05845719575881958
+    },
+    "bytes": 152746
+  },
+  {
+    "kind": "int8",
+    "seed": 102,
+    "domain": "har",
+    "epoch": 58,
+    "validation": {
+      "epoch": 58,
+      "acc": 0.9732977303070761,
+      "loss": 0.10937465727329254
+    },
+    "bytes": 38506
+  },
+  {
+    "kind": "b1",
+    "seed": 102,
+    "domain": "har",
+    "epoch": 46,
+    "validation": {
+      "epoch": 46,
+      "acc": 0.5006675567423231,
+      "loss": 0.7612480521202087
+    },
+    "bytes": 5186
+  },
+  {
+    "kind": "tw",
+    "seed": 102,
+    "domain": "har",
+    "epoch": 40,
+    "validation": {
+      "epoch": 40,
+      "acc": 0.6969292389853138,
+      "loss": 0.6167673468589783
+    },
+    "bytes": 8043
+  },
+  {
+    "kind": "t3",
+    "seed": 102,
+    "domain": "har",
+    "epoch": 55,
+    "validation": {
+      "epoch": 55,
+      "acc": 0.6995994659546061,
+      "loss": 0.6216101050376892
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "t3a3",
+    "seed": 102,
+    "domain": "har",
+    "epoch": 42,
+    "validation": {
+      "epoch": 42,
+      "acc": 0.6929238985313751,
+      "loss": 0.5279324054718018
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "int8",
+    "seed": 103,
+    "domain": "digits",
+    "epoch": 33,
+    "validation": {
+      "epoch": 33,
+      "acc": 0.9902597402597403,
+      "loss": 0.04555894434452057
+    },
+    "bytes": 6842
+  },
+  {
+    "kind": "t3a3",
+    "seed": 103,
+    "domain": "digits",
+    "epoch": 54,
+    "validation": {
+      "epoch": 54,
+      "acc": 0.974025974025974,
+      "loss": 0.07839731127023697
+    },
+    "bytes": 1516
+  },
+  {
+    "kind": "fp32",
+    "seed": 103,
+    "domain": "har",
+    "epoch": 13,
+    "validation": {
+      "epoch": 13,
+      "acc": 0.2897196261682243,
+      "loss": 1.3819653987884521
+    },
+    "bytes": 152746
+  },
+  {
+    "kind": "int8",
+    "seed": 103,
+    "domain": "har",
+    "epoch": 26,
+    "validation": {
+      "epoch": 26,
+      "acc": 0.2897196261682243,
+      "loss": 1.3811802864074707
+    },
+    "bytes": 38506
+  },
+  {
+    "kind": "b1",
+    "seed": 103,
+    "domain": "har",
+    "epoch": 49,
+    "validation": {
+      "epoch": 49,
+      "acc": 0.2389853137516689,
+      "loss": 1.3858805894851685
+    },
+    "bytes": 5186
+  },
+  {
+    "kind": "tw",
+    "seed": 103,
+    "domain": "har",
+    "epoch": 33,
+    "validation": {
+      "epoch": 33,
+      "acc": 0.2897196261682243,
+      "loss": 1.3810243606567383
+    },
+    "bytes": 8043
+  },
+  {
+    "kind": "t3",
+    "seed": 103,
+    "domain": "har",
+    "epoch": 13,
+    "validation": {
+      "epoch": 13,
+      "acc": 0.2897196261682243,
+      "loss": 1.3872628211975098
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "t3a3",
+    "seed": 103,
+    "domain": "har",
+    "epoch": 22,
+    "validation": {
+      "epoch": 22,
+      "acc": 0.2389853137516689,
+      "loss": 1.3862943649291992
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "int8",
+    "seed": 104,
+    "domain": "digits",
+    "epoch": 15,
+    "validation": {
+      "epoch": 15,
+      "acc": 0.9935064935064936,
+      "loss": 0.05127263069152832
+    },
+    "bytes": 6842
+  },
+  {
+    "kind": "t3a3",
+    "seed": 104,
+    "domain": "digits",
+    "epoch": 31,
+    "validation": {
+      "epoch": 31,
+      "acc": 0.9967532467532467,
+      "loss": 0.05406263843178749
+    },
+    "bytes": 1516
+  },
+  {
+    "kind": "fp32",
+    "seed": 104,
+    "domain": "har",
+    "epoch": 37,
+    "validation": {
+      "epoch": 37,
+      "acc": 0.9773030707610146,
+      "loss": 0.08169849961996078
+    },
+    "bytes": 152746
+  },
+  {
+    "kind": "int8",
+    "seed": 104,
+    "domain": "har",
+    "epoch": 45,
+    "validation": {
+      "epoch": 45,
+      "acc": 0.9465954606141522,
+      "loss": 0.24225325882434845
+    },
+    "bytes": 38506
+  },
+  {
+    "kind": "b1",
+    "seed": 104,
+    "domain": "har",
+    "epoch": 36,
+    "validation": {
+      "epoch": 36,
+      "acc": 0.4712950600801068,
+      "loss": 0.7290820479393005
+    },
+    "bytes": 5186
+  },
+  {
+    "kind": "tw",
+    "seed": 104,
+    "domain": "har",
+    "epoch": 57,
+    "validation": {
+      "epoch": 57,
+      "acc": 0.6769025367156208,
+      "loss": 0.5948784351348877
+    },
+    "bytes": 8043
+  },
+  {
+    "kind": "t3",
+    "seed": 104,
+    "domain": "har",
+    "epoch": 44,
+    "validation": {
+      "epoch": 44,
+      "acc": 0.69826435246996,
+      "loss": 0.5908507704734802
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "t3a3",
+    "seed": 104,
+    "domain": "har",
+    "epoch": 24,
+    "validation": {
+      "epoch": 24,
+      "acc": 0.49132176234979974,
+      "loss": 0.79449462890625
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "int8",
+    "seed": 105,
+    "domain": "digits",
+    "epoch": 22,
+    "validation": {
+      "epoch": 22,
+      "acc": 0.9902597402597403,
+      "loss": 0.055096812546253204
+    },
+    "bytes": 6842
+  },
+  {
+    "kind": "t3a3",
+    "seed": 105,
+    "domain": "digits",
+    "epoch": 32,
+    "validation": {
+      "epoch": 32,
+      "acc": 0.9642857142857143,
+      "loss": 0.08632461726665497
+    },
+    "bytes": 1516
+  },
+  {
+    "kind": "fp32",
+    "seed": 105,
+    "domain": "har",
+    "epoch": 39,
+    "validation": {
+      "epoch": 39,
+      "acc": 0.684913217623498,
+      "loss": 0.519208550453186
+    },
+    "bytes": 152746
+  },
+  {
+    "kind": "int8",
+    "seed": 105,
+    "domain": "har",
+    "epoch": 58,
+    "validation": {
+      "epoch": 58,
+      "acc": 0.6622162883845126,
+      "loss": 0.5093265771865845
+    },
+    "bytes": 38506
+  },
+  {
+    "kind": "b1",
+    "seed": 105,
+    "domain": "har",
+    "epoch": 51,
+    "validation": {
+      "epoch": 51,
+      "acc": 0.7209612817089452,
+      "loss": 0.5851949453353882
+    },
+    "bytes": 5186
+  },
+  {
+    "kind": "tw",
+    "seed": 105,
+    "domain": "har",
+    "epoch": 60,
+    "validation": {
+      "epoch": 60,
+      "acc": 0.7009345794392523,
+      "loss": 0.6157417893409729
+    },
+    "bytes": 8043
+  },
+  {
+    "kind": "t3",
+    "seed": 105,
+    "domain": "har",
+    "epoch": 57,
+    "validation": {
+      "epoch": 57,
+      "acc": 0.7236315086782377,
+      "loss": 0.6136788129806519
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "t3a3",
+    "seed": 105,
+    "domain": "har",
+    "epoch": 49,
+    "validation": {
+      "epoch": 49,
+      "acc": 0.4993324432576769,
+      "loss": 0.7236003279685974
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "int8",
+    "seed": 106,
+    "domain": "digits",
+    "epoch": 45,
+    "validation": {
+      "epoch": 45,
+      "acc": 0.9902597402597403,
+      "loss": 0.05101262405514717
+    },
+    "bytes": 6842
+  },
+  {
+    "kind": "t3a3",
+    "seed": 106,
+    "domain": "digits",
+    "epoch": 45,
+    "validation": {
+      "epoch": 45,
+      "acc": 0.9837662337662337,
+      "loss": 0.060698408633470535
+    },
+    "bytes": 1516
+  },
+  {
+    "kind": "fp32",
+    "seed": 106,
+    "domain": "har",
+    "epoch": 44,
+    "validation": {
+      "epoch": 44,
+      "acc": 0.9639519359145527,
+      "loss": 0.11437840759754181
+    },
+    "bytes": 152746
+  },
+  {
+    "kind": "int8",
+    "seed": 106,
+    "domain": "har",
+    "epoch": 35,
+    "validation": {
+      "epoch": 35,
+      "acc": 0.9799732977303071,
+      "loss": 0.06763189285993576
+    },
+    "bytes": 38506
+  },
+  {
+    "kind": "b1",
+    "seed": 106,
+    "domain": "har",
+    "epoch": 48,
+    "validation": {
+      "epoch": 48,
+      "acc": 0.7503337783711616,
+      "loss": 0.7304938435554504
+    },
+    "bytes": 5186
+  },
+  {
+    "kind": "tw",
+    "seed": 106,
+    "domain": "har",
+    "epoch": 56,
+    "validation": {
+      "epoch": 56,
+      "acc": 0.6915887850467289,
+      "loss": 0.6558154821395874
+    },
+    "bytes": 8043
+  },
+  {
+    "kind": "t3",
+    "seed": 106,
+    "domain": "har",
+    "epoch": 50,
+    "validation": {
+      "epoch": 50,
+      "acc": 0.7036048064085447,
+      "loss": 0.6593170166015625
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "t3a3",
+    "seed": 106,
+    "domain": "har",
+    "epoch": 39,
+    "validation": {
+      "epoch": 39,
+      "acc": 0.6929238985313751,
+      "loss": 0.6580150723457336
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "int8",
+    "seed": 107,
+    "domain": "digits",
+    "epoch": 22,
+    "validation": {
+      "epoch": 22,
+      "acc": 0.987012987012987,
+      "loss": 0.055687401443719864
+    },
+    "bytes": 6842
+  },
+  {
+    "kind": "t3a3",
+    "seed": 107,
+    "domain": "digits",
+    "epoch": 46,
+    "validation": {
+      "epoch": 46,
+      "acc": 0.9902597402597403,
+      "loss": 0.04189428314566612
+    },
+    "bytes": 1516
+  },
+  {
+    "kind": "fp32",
+    "seed": 107,
+    "domain": "har",
+    "epoch": 56,
+    "validation": {
+      "epoch": 56,
+      "acc": 0.9959946595460614,
+      "loss": 0.019108327105641365
+    },
+    "bytes": 152746
+  },
+  {
+    "kind": "int8",
+    "seed": 107,
+    "domain": "har",
+    "epoch": 57,
+    "validation": {
+      "epoch": 57,
+      "acc": 0.9719626168224299,
+      "loss": 0.08134966343641281
+    },
+    "bytes": 38506
+  },
+  {
+    "kind": "b1",
+    "seed": 107,
+    "domain": "har",
+    "epoch": 50,
+    "validation": {
+      "epoch": 50,
+      "acc": 0.5287049399198932,
+      "loss": 0.7908107042312622
+    },
+    "bytes": 5186
+  },
+  {
+    "kind": "tw",
+    "seed": 107,
+    "domain": "har",
+    "epoch": 52,
+    "validation": {
+      "epoch": 52,
+      "acc": 0.9586114819759679,
+      "loss": 0.6677137017250061
+    },
+    "bytes": 8043
+  },
+  {
+    "kind": "t3",
+    "seed": 107,
+    "domain": "har",
+    "epoch": 44,
+    "validation": {
+      "epoch": 44,
+      "acc": 0.8891855807743658,
+      "loss": 0.6494320631027222
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "t3a3",
+    "seed": 107,
+    "domain": "har",
+    "epoch": 53,
+    "validation": {
+      "epoch": 53,
+      "acc": 0.8477970627503337,
+      "loss": 0.39033979177474976
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "int8",
+    "seed": 108,
+    "domain": "digits",
+    "epoch": 21,
+    "validation": {
+      "epoch": 21,
+      "acc": 0.9902597402597403,
+      "loss": 0.054802846163511276
+    },
+    "bytes": 6842
+  },
+  {
+    "kind": "t3a3",
+    "seed": 108,
+    "domain": "digits",
+    "epoch": 26,
+    "validation": {
+      "epoch": 26,
+      "acc": 0.9837662337662337,
+      "loss": 0.07467368990182877
+    },
+    "bytes": 1516
+  },
+  {
+    "kind": "fp32",
+    "seed": 108,
+    "domain": "har",
+    "epoch": 43,
+    "validation": {
+      "epoch": 43,
+      "acc": 0.9973297730307076,
+      "loss": 0.009891641326248646
+    },
+    "bytes": 152746
+  },
+  {
+    "kind": "int8",
+    "seed": 108,
+    "domain": "har",
+    "epoch": 53,
+    "validation": {
+      "epoch": 53,
+      "acc": 0.9879839786381842,
+      "loss": 0.02836228348314762
+    },
+    "bytes": 38506
+  },
+  {
+    "kind": "b1",
+    "seed": 108,
+    "domain": "har",
+    "epoch": 59,
+    "validation": {
+      "epoch": 59,
+      "acc": 0.9506008010680908,
+      "loss": 0.41682353615760803
+    },
+    "bytes": 5186
+  },
+  {
+    "kind": "tw",
+    "seed": 108,
+    "domain": "har",
+    "epoch": 51,
+    "validation": {
+      "epoch": 51,
+      "acc": 0.7222963951935915,
+      "loss": 0.5353712439537048
+    },
+    "bytes": 8043
+  },
+  {
+    "kind": "t3",
+    "seed": 108,
+    "domain": "har",
+    "epoch": 59,
+    "validation": {
+      "epoch": 59,
+      "acc": 0.7343124165554072,
+      "loss": 0.5301202535629272
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "t3a3",
+    "seed": 108,
+    "domain": "har",
+    "epoch": 39,
+    "validation": {
+      "epoch": 39,
+      "acc": 0.671562082777036,
+      "loss": 0.49455609917640686
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "int8",
+    "seed": 109,
+    "domain": "digits",
+    "epoch": 22,
+    "validation": {
+      "epoch": 22,
+      "acc": 0.9837662337662337,
+      "loss": 0.05996501073241234
+    },
+    "bytes": 6842
+  },
+  {
+    "kind": "t3a3",
+    "seed": 109,
+    "domain": "digits",
+    "epoch": 32,
+    "validation": {
+      "epoch": 32,
+      "acc": 0.9707792207792207,
+      "loss": 0.07582151889801025
+    },
+    "bytes": 1516
+  },
+  {
+    "kind": "fp32",
+    "seed": 109,
+    "domain": "har",
+    "epoch": 41,
+    "validation": {
+      "epoch": 41,
+      "acc": 0.9919893190921228,
+      "loss": 0.0466681569814682
+    },
+    "bytes": 152746
+  },
+  {
+    "kind": "int8",
+    "seed": 109,
+    "domain": "har",
+    "epoch": 48,
+    "validation": {
+      "epoch": 48,
+      "acc": 0.9572763684913218,
+      "loss": 0.1110549047589302
+    },
+    "bytes": 38506
+  },
+  {
+    "kind": "b1",
+    "seed": 109,
+    "domain": "har",
+    "epoch": 32,
+    "validation": {
+      "epoch": 32,
+      "acc": 0.671562082777036,
+      "loss": 0.659980833530426
+    },
+    "bytes": 5186
+  },
+  {
+    "kind": "tw",
+    "seed": 109,
+    "domain": "har",
+    "epoch": 50,
+    "validation": {
+      "epoch": 50,
+      "acc": 0.5006675567423231,
+      "loss": 0.7858672142028809
+    },
+    "bytes": 8043
+  },
+  {
+    "kind": "t3",
+    "seed": 109,
+    "domain": "har",
+    "epoch": 30,
+    "validation": {
+      "epoch": 30,
+      "acc": 0.4993324432576769,
+      "loss": 0.777940571308136
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "t3a3",
+    "seed": 109,
+    "domain": "har",
+    "epoch": 58,
+    "validation": {
+      "epoch": 58,
+      "acc": 0.6528704939919893,
+      "loss": 0.5622259378433228
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "int8",
+    "seed": 110,
+    "domain": "digits",
+    "epoch": 39,
+    "validation": {
+      "epoch": 39,
+      "acc": 0.9935064935064936,
+      "loss": 0.04927027225494385
+    },
+    "bytes": 6842
+  },
+  {
+    "kind": "t3a3",
+    "seed": 110,
+    "domain": "digits",
+    "epoch": 36,
+    "validation": {
+      "epoch": 36,
+      "acc": 0.9772727272727273,
+      "loss": 0.06005728617310524
+    },
+    "bytes": 1516
+  },
+  {
+    "kind": "fp32",
+    "seed": 110,
+    "domain": "har",
+    "epoch": 16,
+    "validation": {
+      "epoch": 16,
+      "acc": 0.9879839786381842,
+      "loss": 0.04862901568412781
+    },
+    "bytes": 152746
+  },
+  {
+    "kind": "int8",
+    "seed": 110,
+    "domain": "har",
+    "epoch": 49,
+    "validation": {
+      "epoch": 49,
+      "acc": 0.9732977303070761,
+      "loss": 0.10603766143321991
+    },
+    "bytes": 38506
+  },
+  {
+    "kind": "b1",
+    "seed": 110,
+    "domain": "har",
+    "epoch": 53,
+    "validation": {
+      "epoch": 53,
+      "acc": 0.8678237650200267,
+      "loss": 0.5259669423103333
+    },
+    "bytes": 5186
+  },
+  {
+    "kind": "tw",
+    "seed": 110,
+    "domain": "har",
+    "epoch": 31,
+    "validation": {
+      "epoch": 31,
+      "acc": 0.7156208277703605,
+      "loss": 0.5306332111358643
+    },
+    "bytes": 8043
+  },
+  {
+    "kind": "t3",
+    "seed": 110,
+    "domain": "har",
+    "epoch": 55,
+    "validation": {
+      "epoch": 55,
+      "acc": 0.7209612817089452,
+      "loss": 0.646659791469574
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "t3a3",
+    "seed": 110,
+    "domain": "har",
+    "epoch": 37,
+    "validation": {
+      "epoch": 37,
+      "acc": 0.6875834445927904,
+      "loss": 0.5280207991600037
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "int8",
+    "seed": 111,
+    "domain": "digits",
+    "epoch": 44,
+    "validation": {
+      "epoch": 44,
+      "acc": 0.9902597402597403,
+      "loss": 0.05443989112973213
+    },
+    "bytes": 6842
+  },
+  {
+    "kind": "t3a3",
+    "seed": 111,
+    "domain": "digits",
+    "epoch": 49,
+    "validation": {
+      "epoch": 49,
+      "acc": 0.9805194805194806,
+      "loss": 0.05904259532690048
+    },
+    "bytes": 1516
+  },
+  {
+    "kind": "fp32",
+    "seed": 111,
+    "domain": "har",
+    "epoch": 33,
+    "validation": {
+      "epoch": 33,
+      "acc": 0.9946595460614153,
+      "loss": 0.01997874304652214
+    },
+    "bytes": 152746
+  },
+  {
+    "kind": "int8",
+    "seed": 111,
+    "domain": "har",
+    "epoch": 25,
+    "validation": {
+      "epoch": 25,
+      "acc": 0.986648865153538,
+      "loss": 0.04323799908161163
+    },
+    "bytes": 38506
+  },
+  {
+    "kind": "b1",
+    "seed": 111,
+    "domain": "har",
+    "epoch": 60,
+    "validation": {
+      "epoch": 60,
+      "acc": 0.9599465954606141,
+      "loss": 0.1974831521511078
+    },
+    "bytes": 5186
+  },
+  {
+    "kind": "tw",
+    "seed": 111,
+    "domain": "har",
+    "epoch": 56,
+    "validation": {
+      "epoch": 56,
+      "acc": 0.9572763684913218,
+      "loss": 0.17209698259830475
+    },
+    "bytes": 8043
+  },
+  {
+    "kind": "t3",
+    "seed": 111,
+    "domain": "har",
+    "epoch": 49,
+    "validation": {
+      "epoch": 49,
+      "acc": 0.9586114819759679,
+      "loss": 0.15843147039413452
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "t3a3",
+    "seed": 111,
+    "domain": "har",
+    "epoch": 24,
+    "validation": {
+      "epoch": 24,
+      "acc": 0.9425901201602136,
+      "loss": 0.20450085401535034
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "int8",
+    "seed": 112,
+    "domain": "digits",
+    "epoch": 24,
+    "validation": {
+      "epoch": 24,
+      "acc": 0.9902597402597403,
+      "loss": 0.04280431568622589
+    },
+    "bytes": 6842
+  },
+  {
+    "kind": "t3a3",
+    "seed": 112,
+    "domain": "digits",
+    "epoch": 60,
+    "validation": {
+      "epoch": 60,
+      "acc": 0.9805194805194806,
+      "loss": 0.056975606828927994
+    },
+    "bytes": 1516
+  },
+  {
+    "kind": "fp32",
+    "seed": 112,
+    "domain": "har",
+    "epoch": 17,
+    "validation": {
+      "epoch": 17,
+      "acc": 0.986648865153538,
+      "loss": 0.04142249748110771
+    },
+    "bytes": 152746
+  },
+  {
+    "kind": "int8",
+    "seed": 112,
+    "domain": "har",
+    "epoch": 39,
+    "validation": {
+      "epoch": 39,
+      "acc": 0.9813084112149533,
+      "loss": 0.06231721118092537
+    },
+    "bytes": 38506
+  },
+  {
+    "kind": "b1",
+    "seed": 112,
+    "domain": "har",
+    "epoch": 46,
+    "validation": {
+      "epoch": 46,
+      "acc": 0.9372496662216289,
+      "loss": 0.465577632188797
+    },
+    "bytes": 5186
+  },
+  {
+    "kind": "tw",
+    "seed": 112,
+    "domain": "har",
+    "epoch": 39,
+    "validation": {
+      "epoch": 39,
+      "acc": 0.9826435246995995,
+      "loss": 0.07447342574596405
+    },
+    "bytes": 8043
+  },
+  {
+    "kind": "t3",
+    "seed": 112,
+    "domain": "har",
+    "epoch": 43,
+    "validation": {
+      "epoch": 43,
+      "acc": 0.9759679572763685,
+      "loss": 0.07296502590179443
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "t3a3",
+    "seed": 112,
+    "domain": "har",
+    "epoch": 44,
+    "validation": {
+      "epoch": 44,
+      "acc": 0.9679572763684913,
+      "loss": 0.11058784276247025
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "int8",
+    "seed": 113,
+    "domain": "digits",
+    "epoch": 18,
+    "validation": {
+      "epoch": 18,
+      "acc": 0.9935064935064936,
+      "loss": 0.04333890229463577
+    },
+    "bytes": 6842
+  },
+  {
+    "kind": "t3a3",
+    "seed": 113,
+    "domain": "digits",
+    "epoch": 54,
+    "validation": {
+      "epoch": 54,
+      "acc": 0.9805194805194806,
+      "loss": 0.0807274878025055
+    },
+    "bytes": 1516
+  },
+  {
+    "kind": "fp32",
+    "seed": 113,
+    "domain": "har",
+    "epoch": 47,
+    "validation": {
+      "epoch": 47,
+      "acc": 0.7863818424566088,
+      "loss": 0.33419397473335266
+    },
+    "bytes": 152746
+  },
+  {
+    "kind": "int8",
+    "seed": 113,
+    "domain": "har",
+    "epoch": 50,
+    "validation": {
+      "epoch": 50,
+      "acc": 0.7449933244325768,
+      "loss": 0.4487283527851105
+    },
+    "bytes": 38506
+  },
+  {
+    "kind": "b1",
+    "seed": 113,
+    "domain": "har",
+    "epoch": 52,
+    "validation": {
+      "epoch": 52,
+      "acc": 0.4712950600801068,
+      "loss": 0.9944503903388977
+    },
+    "bytes": 5186
+  },
+  {
+    "kind": "tw",
+    "seed": 113,
+    "domain": "har",
+    "epoch": 34,
+    "validation": {
+      "epoch": 34,
+      "acc": 0.2897196261682243,
+      "loss": 1.3860187530517578
+    },
+    "bytes": 8043
+  },
+  {
+    "kind": "t3",
+    "seed": 113,
+    "domain": "har",
+    "epoch": 35,
+    "validation": {
+      "epoch": 35,
+      "acc": 0.2897196261682243,
+      "loss": 1.3941245079040527
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "t3a3",
+    "seed": 113,
+    "domain": "har",
+    "epoch": 27,
+    "validation": {
+      "epoch": 27,
+      "acc": 0.5287049399198932,
+      "loss": 0.7758476138114929
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "int8",
+    "seed": 114,
+    "domain": "digits",
+    "epoch": 30,
+    "validation": {
+      "epoch": 30,
+      "acc": 0.9902597402597403,
+      "loss": 0.06561246514320374
+    },
+    "bytes": 6842
+  },
+  {
+    "kind": "t3a3",
+    "seed": 114,
+    "domain": "digits",
+    "epoch": 52,
+    "validation": {
+      "epoch": 52,
+      "acc": 0.9837662337662337,
+      "loss": 0.08273950219154358
+    },
+    "bytes": 1516
+  },
+  {
+    "kind": "fp32",
+    "seed": 114,
+    "domain": "har",
+    "epoch": 52,
+    "validation": {
+      "epoch": 52,
+      "acc": 0.9973297730307076,
+      "loss": 0.014209293760359287
+    },
+    "bytes": 152746
+  },
+  {
+    "kind": "int8",
+    "seed": 114,
+    "domain": "har",
+    "epoch": 43,
+    "validation": {
+      "epoch": 43,
+      "acc": 0.9893190921228304,
+      "loss": 0.03793597221374512
+    },
+    "bytes": 38506
+  },
+  {
+    "kind": "b1",
+    "seed": 114,
+    "domain": "har",
+    "epoch": 55,
+    "validation": {
+      "epoch": 55,
+      "acc": 0.8731642189586115,
+      "loss": 0.4567199647426605
+    },
+    "bytes": 5186
+  },
+  {
+    "kind": "tw",
+    "seed": 114,
+    "domain": "har",
+    "epoch": 55,
+    "validation": {
+      "epoch": 55,
+      "acc": 0.9546061415220294,
+      "loss": 0.2784085273742676
+    },
+    "bytes": 8043
+  },
+  {
+    "kind": "t3",
+    "seed": 114,
+    "domain": "har",
+    "epoch": 50,
+    "validation": {
+      "epoch": 50,
+      "acc": 0.9586114819759679,
+      "loss": 0.29726651310920715
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "t3a3",
+    "seed": 114,
+    "domain": "har",
+    "epoch": 28,
+    "validation": {
+      "epoch": 28,
+      "acc": 0.9238985313751669,
+      "loss": 0.3144065737724304
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "int8",
+    "seed": 115,
+    "domain": "digits",
+    "epoch": 42,
+    "validation": {
+      "epoch": 42,
+      "acc": 0.9902597402597403,
+      "loss": 0.040959227830171585
+    },
+    "bytes": 6842
+  },
+  {
+    "kind": "t3a3",
+    "seed": 115,
+    "domain": "digits",
+    "epoch": 38,
+    "validation": {
+      "epoch": 38,
+      "acc": 0.987012987012987,
+      "loss": 0.05731887370347977
+    },
+    "bytes": 1516
+  },
+  {
+    "kind": "fp32",
+    "seed": 115,
+    "domain": "har",
+    "epoch": 60,
+    "validation": {
+      "epoch": 60,
+      "acc": 0.951935914552737,
+      "loss": 0.12001516669988632
+    },
+    "bytes": 152746
+  },
+  {
+    "kind": "int8",
+    "seed": 115,
+    "domain": "har",
+    "epoch": 58,
+    "validation": {
+      "epoch": 58,
+      "acc": 0.9773030707610146,
+      "loss": 0.09804291278123856
+    },
+    "bytes": 38506
+  },
+  {
+    "kind": "b1",
+    "seed": 115,
+    "domain": "har",
+    "epoch": 39,
+    "validation": {
+      "epoch": 39,
+      "acc": 0.5006675567423231,
+      "loss": 0.8576138615608215
+    },
+    "bytes": 5186
+  },
+  {
+    "kind": "tw",
+    "seed": 115,
+    "domain": "har",
+    "epoch": 46,
+    "validation": {
+      "epoch": 46,
+      "acc": 0.945260347129506,
+      "loss": 0.38779714703559875
+    },
+    "bytes": 8043
+  },
+  {
+    "kind": "t3",
+    "seed": 115,
+    "domain": "har",
+    "epoch": 57,
+    "validation": {
+      "epoch": 57,
+      "acc": 0.9559412550066756,
+      "loss": 0.3419051766395569
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "t3a3",
+    "seed": 115,
+    "domain": "har",
+    "epoch": 55,
+    "validation": {
+      "epoch": 55,
+      "acc": 0.9238985313751669,
+      "loss": 0.24732480943202972
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "int8",
+    "seed": 116,
+    "domain": "digits",
+    "epoch": 41,
+    "validation": {
+      "epoch": 41,
+      "acc": 0.9935064935064936,
+      "loss": 0.048305727541446686
+    },
+    "bytes": 6842
+  },
+  {
+    "kind": "t3a3",
+    "seed": 116,
+    "domain": "digits",
+    "epoch": 53,
+    "validation": {
+      "epoch": 53,
+      "acc": 0.9707792207792207,
+      "loss": 0.08628618717193604
+    },
+    "bytes": 1516
+  },
+  {
+    "kind": "fp32",
+    "seed": 116,
+    "domain": "har",
+    "epoch": 38,
+    "validation": {
+      "epoch": 38,
+      "acc": 0.7890520694259012,
+      "loss": 0.32039573788642883
+    },
+    "bytes": 152746
+  },
+  {
+    "kind": "int8",
+    "seed": 116,
+    "domain": "har",
+    "epoch": 60,
+    "validation": {
+      "epoch": 60,
+      "acc": 0.9372496662216289,
+      "loss": 0.2855921685695648
+    },
+    "bytes": 38506
+  },
+  {
+    "kind": "b1",
+    "seed": 116,
+    "domain": "har",
+    "epoch": 59,
+    "validation": {
+      "epoch": 59,
+      "acc": 0.4712950600801068,
+      "loss": 0.7920951247215271
+    },
+    "bytes": 5186
+  },
+  {
+    "kind": "tw",
+    "seed": 116,
+    "domain": "har",
+    "epoch": 43,
+    "validation": {
+      "epoch": 43,
+      "acc": 0.945260347129506,
+      "loss": 0.46005570888519287
+    },
+    "bytes": 8043
+  },
+  {
+    "kind": "t3",
+    "seed": 116,
+    "domain": "har",
+    "epoch": 59,
+    "validation": {
+      "epoch": 59,
+      "acc": 0.9399198931909212,
+      "loss": 0.45952078700065613
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "t3a3",
+    "seed": 116,
+    "domain": "har",
+    "epoch": 54,
+    "validation": {
+      "epoch": 54,
+      "acc": 0.8117489986648865,
+      "loss": 0.4866153597831726
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "int8",
+    "seed": 117,
+    "domain": "digits",
+    "epoch": 21,
+    "validation": {
+      "epoch": 21,
+      "acc": 0.9902597402597403,
+      "loss": 0.05117868259549141
+    },
+    "bytes": 6842
+  },
+  {
+    "kind": "t3a3",
+    "seed": 117,
+    "domain": "digits",
+    "epoch": 32,
+    "validation": {
+      "epoch": 32,
+      "acc": 0.9902597402597403,
+      "loss": 0.03595465421676636
+    },
+    "bytes": 1516
+  },
+  {
+    "kind": "fp32",
+    "seed": 117,
+    "domain": "har",
+    "epoch": 31,
+    "validation": {
+      "epoch": 31,
+      "acc": 0.5166889185580774,
+      "loss": 0.7019339799880981
+    },
+    "bytes": 152746
+  },
+  {
+    "kind": "int8",
+    "seed": 117,
+    "domain": "har",
+    "epoch": 53,
+    "validation": {
+      "epoch": 53,
+      "acc": 0.5287049399198932,
+      "loss": 0.7250417470932007
+    },
+    "bytes": 38506
+  },
+  {
+    "kind": "b1",
+    "seed": 117,
+    "domain": "har",
+    "epoch": 40,
+    "validation": {
+      "epoch": 40,
+      "acc": 0.4699599465954606,
+      "loss": 1.1765592098236084
+    },
+    "bytes": 5186
+  },
+  {
+    "kind": "tw",
+    "seed": 117,
+    "domain": "har",
+    "epoch": 57,
+    "validation": {
+      "epoch": 57,
+      "acc": 0.4699599465954606,
+      "loss": 1.0180588960647583
+    },
+    "bytes": 8043
+  },
+  {
+    "kind": "t3",
+    "seed": 117,
+    "domain": "har",
+    "epoch": 28,
+    "validation": {
+      "epoch": 28,
+      "acc": 0.4712950600801068,
+      "loss": 1.072373628616333
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "t3a3",
+    "seed": 117,
+    "domain": "har",
+    "epoch": 16,
+    "validation": {
+      "epoch": 16,
+      "acc": 0.4993324432576769,
+      "loss": 0.9524223208427429
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "int8",
+    "seed": 118,
+    "domain": "digits",
+    "epoch": 20,
+    "validation": {
+      "epoch": 20,
+      "acc": 0.9902597402597403,
+      "loss": 0.05366554483771324
+    },
+    "bytes": 6842
+  },
+  {
+    "kind": "t3a3",
+    "seed": 118,
+    "domain": "digits",
+    "epoch": 40,
+    "validation": {
+      "epoch": 40,
+      "acc": 0.9837662337662337,
+      "loss": 0.04557480290532112
+    },
+    "bytes": 1516
+  },
+  {
+    "kind": "fp32",
+    "seed": 118,
+    "domain": "har",
+    "epoch": 25,
+    "validation": {
+      "epoch": 25,
+      "acc": 0.986648865153538,
+      "loss": 0.04991839826107025
+    },
+    "bytes": 152746
+  },
+  {
+    "kind": "int8",
+    "seed": 118,
+    "domain": "har",
+    "epoch": 42,
+    "validation": {
+      "epoch": 42,
+      "acc": 0.9706275033377837,
+      "loss": 0.11974651366472244
+    },
+    "bytes": 38506
+  },
+  {
+    "kind": "b1",
+    "seed": 118,
+    "domain": "har",
+    "epoch": 43,
+    "validation": {
+      "epoch": 43,
+      "acc": 0.6942590120160214,
+      "loss": 0.6756954193115234
+    },
+    "bytes": 5186
+  },
+  {
+    "kind": "tw",
+    "seed": 118,
+    "domain": "har",
+    "epoch": 55,
+    "validation": {
+      "epoch": 55,
+      "acc": 0.9412550066755674,
+      "loss": 0.34466537833213806
+    },
+    "bytes": 8043
+  },
+  {
+    "kind": "t3",
+    "seed": 118,
+    "domain": "har",
+    "epoch": 48,
+    "validation": {
+      "epoch": 48,
+      "acc": 0.9292389853137517,
+      "loss": 0.3433406949043274
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "t3a3",
+    "seed": 118,
+    "domain": "har",
+    "epoch": 40,
+    "validation": {
+      "epoch": 40,
+      "acc": 0.8811748998664887,
+      "loss": 0.3618967533111572
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "int8",
+    "seed": 119,
+    "domain": "digits",
+    "epoch": 54,
+    "validation": {
+      "epoch": 54,
+      "acc": 0.9935064935064936,
+      "loss": 0.04881137236952782
+    },
+    "bytes": 6842
+  },
+  {
+    "kind": "t3a3",
+    "seed": 119,
+    "domain": "digits",
+    "epoch": 59,
+    "validation": {
+      "epoch": 59,
+      "acc": 0.987012987012987,
+      "loss": 0.06687361001968384
+    },
+    "bytes": 1516
+  },
+  {
+    "kind": "fp32",
+    "seed": 119,
+    "domain": "har",
+    "epoch": 36,
+    "validation": {
+      "epoch": 36,
+      "acc": 0.2897196261682243,
+      "loss": 1.3817312717437744
+    },
+    "bytes": 152746
+  },
+  {
+    "kind": "int8",
+    "seed": 119,
+    "domain": "har",
+    "epoch": 26,
+    "validation": {
+      "epoch": 26,
+      "acc": 0.2897196261682243,
+      "loss": 1.381371021270752
+    },
+    "bytes": 38506
+  },
+  {
+    "kind": "b1",
+    "seed": 119,
+    "domain": "har",
+    "epoch": 55,
+    "validation": {
+      "epoch": 55,
+      "acc": 0.4993324432576769,
+      "loss": 0.8217098712921143
+    },
+    "bytes": 5186
+  },
+  {
+    "kind": "tw",
+    "seed": 119,
+    "domain": "har",
+    "epoch": 55,
+    "validation": {
+      "epoch": 55,
+      "acc": 0.4712950600801068,
+      "loss": 0.9119027256965637
+    },
+    "bytes": 8043
+  },
+  {
+    "kind": "t3",
+    "seed": 119,
+    "domain": "har",
+    "epoch": 56,
+    "validation": {
+      "epoch": 56,
+      "acc": 0.4712950600801068,
+      "loss": 0.9601287841796875
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "t3a3",
+    "seed": 119,
+    "domain": "har",
+    "epoch": 30,
+    "validation": {
+      "epoch": 30,
+      "acc": 0.4993324432576769,
+      "loss": 0.813734233379364
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "int8",
+    "seed": 120,
+    "domain": "digits",
+    "epoch": 50,
+    "validation": {
+      "epoch": 50,
+      "acc": 0.987012987012987,
+      "loss": 0.061509180814027786
+    },
+    "bytes": 6842
+  },
+  {
+    "kind": "t3a3",
+    "seed": 120,
+    "domain": "digits",
+    "epoch": 45,
+    "validation": {
+      "epoch": 45,
+      "acc": 0.9805194805194806,
+      "loss": 0.05781882628798485
+    },
+    "bytes": 1516
+  },
+  {
+    "kind": "fp32",
+    "seed": 120,
+    "domain": "har",
+    "epoch": 25,
+    "validation": {
+      "epoch": 25,
+      "acc": 0.9906542056074766,
+      "loss": 0.027436982840299606
+    },
+    "bytes": 152746
+  },
+  {
+    "kind": "int8",
+    "seed": 120,
+    "domain": "har",
+    "epoch": 32,
+    "validation": {
+      "epoch": 32,
+      "acc": 0.9813084112149533,
+      "loss": 0.05852542817592621
+    },
+    "bytes": 38506
+  },
+  {
+    "kind": "b1",
+    "seed": 120,
+    "domain": "har",
+    "epoch": 52,
+    "validation": {
+      "epoch": 52,
+      "acc": 0.9118825100133512,
+      "loss": 0.47820907831192017
+    },
+    "bytes": 5186
+  },
+  {
+    "kind": "tw",
+    "seed": 120,
+    "domain": "har",
+    "epoch": 32,
+    "validation": {
+      "epoch": 32,
+      "acc": 0.7036048064085447,
+      "loss": 0.5494702458381653
+    },
+    "bytes": 8043
+  },
+  {
+    "kind": "t3",
+    "seed": 120,
+    "domain": "har",
+    "epoch": 46,
+    "validation": {
+      "epoch": 46,
+      "acc": 0.6795727636849133,
+      "loss": 0.5789363980293274
+    },
+    "bytes": 7843
+  },
+  {
+    "kind": "t3a3",
+    "seed": 120,
+    "domain": "har",
+    "epoch": 43,
+    "validation": {
+      "epoch": 43,
+      "acc": 0.6862483311081442,
+      "loss": 0.5238644480705261
+    },
+    "bytes": 7843
+  }
+]

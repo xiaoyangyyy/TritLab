@@ -1,0 +1,18 @@
+{
+  "identical_artifacts": [
+    "b1.tln",
+    "fp32.tln",
+    "int8.tln",
+    "t3.tasm",
+    "t3.tln",
+    "t3.trm",
+    "t3a3.tasm",
+    "t3a3.tln",
+    "t3a3.trm",
+    "tw.tln"
+  ],
+  "seed_count": 10,
+  "runs": 60,
+  "identical_predictions": true,
+  "identical_run_metrics_excluding_time": true
+}

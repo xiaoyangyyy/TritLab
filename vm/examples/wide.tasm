@@ -1,0 +1,9 @@
+; 宽累加保留超过单个字的结果
+LI R0, 4000
+LI R1, 3
+CLR
+MAC R0, R1
+MAC R0, R1
+ACT R2, 1, 4, 9841
+OUT R2
+HALT

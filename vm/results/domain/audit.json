@@ -1,0 +1,11 @@
+{
+  "models": 240,
+  "checked_scores": 4554240,
+  "matched_digit_vectors": 640,
+  "errors": 0,
+  "diagnosis": {
+    "models": 240,
+    "checked_scores": 1707840,
+    "errors": 0
+  }
+}
